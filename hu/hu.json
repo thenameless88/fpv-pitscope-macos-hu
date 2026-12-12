@@ -1,0 +1,3192 @@
+[
+ {
+  "context": "C5Backend",
+  "source": "No ESP32-C5 found. Connect it by its native USB port (not the UART bridge).",
+  "hu": "Nem található ESP32-C5. A natív USB portjára csatlakoztasd (ne az UART-hídéra)."
+ },
+ {
+  "context": "C5Backend",
+  "source": "This browser cannot talk to the ESP32-C5 (it has no Web Serial): open the page in Chrome or Edge on a computer.",
+  "hu": "Ez a böngésző nem tud beszélni az ESP32-C5-tel (nincs Web Serial): nyisd meg az oldalt számítógépen Chrome-ban vagy Edge-ben."
+ },
+ {
+  "context": "C5Backend",
+  "source": "Could not open %1: %2",
+  "hu": "Nem sikerült megnyitni: %1: %2"
+ },
+ {
+  "context": "C5Backend",
+  "source": "The board on %1 does not have a compatible firmware (pitscope-c5, or ESPsoup with SWEEP). How to install it: %2",
+  "hu": "A(z) %1 porton lévő kártyán nincs kompatibilis firmware (pitscope-c5, vagy ESPsoup SWEEP-pel). Telepítés módja: %2"
+ },
+ {
+  "context": "C5Backend",
+  "source": "ESP32-C5 connected (%1, %2)",
+  "hu": "ESP32-C5 csatlakoztatva (%1, %2)"
+ },
+ {
+  "context": "C5Backend",
+  "source": "This ESP32-C5 firmware has no video (DEMODFM): update it from %1",
+  "hu": "Ebben az ESP32-C5 firmware-ben nincs videó (DEMODFM): frissítsd innen: %1"
+ },
+ {
+  "context": "C5Backend",
+  "source": "No analog video found",
+  "hu": "Nem található analóg videó"
+ },
+ {
+  "context": "C5Backend",
+  "source": "The ESP32-C5 does not do the 2.4 GHz analyzer yet: it needs the adapter",
+  "hu": "Az ESP32-C5 még nem tudja a 2,4 GHz-es elemzőt: ahhoz az adapter kell"
+ },
+ {
+  "context": "C5Backend",
+  "source": "ESP32-C5 disconnected",
+  "hu": "ESP32-C5 leválasztva"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Bands to analyse",
+  "hu": "Elemzendő sávok"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "L  Low band",
+  "hu": "L  Alsó sáv"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pilots flying together",
+  "hu": "Egyszerre repülő pilóták"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "5.8 GHz channels",
+  "hu": "5,8 GHz-es csatornák"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Analog",
+  "hu": "Analóg"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "WiFi rules",
+  "hu": "WiFi-szabályok"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Europe",
+  "hu": "Európa"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "USA and others",
+  "hu": "USA és mások"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Which 5 GHz WiFi channels exist where you fly, and how wide a network on each one can be (in Europe, channels 144 and 169-177 do not exist).",
+  "hu": "Mely 5 GHz-es WiFi-csatornák léteznek ott, ahol repülsz, és milyen széles lehet rajtuk egy hálózat (Európában a 144-es és a 169-177-es csatorna nem létezik)."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Stop",
+  "hu": "Leállítás"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Start analysis",
+  "hu": "Elemzés indítása"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "WiFi seen (dashed: rest of its block while its width is unknown)",
+  "hu": "Látott WiFi (szaggatott: a blokkja többi része, amíg a szélessége ismeretlen)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "The history is open in a window of its own.",
+  "hu": "Az előzmények külön ablakban vannak megnyitva."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Bring it back here",
+  "hu": "Vissza ide"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pinned channel (right-click a mark to pin)",
+  "hu": "Rögzített csatorna (jobb klikk egy jelölésen a rögzítéshez)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Sweep: just measured (bright), fading until the next pass",
+  "hu": "Pásztázás: épp mért (világos), halványul a következő menetig"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Legend",
+  "hu": "Jelmagyarázat"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Waterfall: one row per sweep, newest on top",
+  "hu": "Vízesés: pásztázásonként egy sor, a legújabb felül"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Bands, pilots and on the air",
+  "hu": "Sávok, pilóták és adásban"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "System",
+  "hu": "Rendszer"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Channel",
+  "hu": "Csatorna"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "MHz",
+  "hu": "MHz"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Interference",
+  "hu": "Interferencia"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pin",
+  "hu": "Rögzítés"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Tick to pin the channel you have given to a pilot: it stays in every analysis and the advice only chooses the rest.",
+  "hu": "Pipáld be a pilótának kiosztott csatorna rögzítéséhez: minden elemzésben megmarad, és a javaslat csak a többit választja."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Recommendation",
+  "hu": "Javaslat"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Race",
+  "hu": "Verseny"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Tick a row to pin its channel; right-click a channel mark on the graph to pin any other. Pinned channels are kept between analyses.",
+  "hu": "Pipálj be egy sort a csatornája rögzítéséhez; bármely másikat a grafikonon a csatornajelölésre jobb klikkel rögzítheted. A rögzített csatornák megmaradnak az elemzések között."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Unpin all",
+  "hu": "Összes rögzítés feloldása"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Start race now",
+  "hu": "Verseny indítása most"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "During the race, keeps sweeping and follows each pinned channel: its pilot's signal, dropouts, other signals on top of it and interference. Pilots on pinned channels count as yours. Suggests a move if a pilot would clearly do better on another free channel.",
+  "hu": "A verseny alatt folyamatosan pásztáz, és követi az összes rögzített csatornát: a pilóta jelét, a kieséseket, a rá kerülő más jeleket és az interferenciát. A rögzített csatornákon lévő pilóták a tieidnek számítanak. Áthelyezést javasol, ha egy pilóta egy másik szabad csatornán egyértelműen jobban járna."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Start when the pilots are up",
+  "hu": "Indítás, amikor a pilóták felszálltak"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Starts the analysis if needed and waits: race tracking starts by itself as soon as the chosen number of pilots are on the air on their pinned channels. Press again to cancel.",
+  "hu": "Szükség esetén elindítja az elemzést és vár: a versenykövetés magától indul, amint a választott számú pilóta adásban van a rögzített csatornáján. Megszakításhoz nyomd meg újra."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "How the race starts, and whether it stops by itself",
+  "hu": "Hogyan induljon a verseny, és álljon-e le magától"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pilots:",
+  "hu": "Pilóták:"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "all",
+  "hu": "mind"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "How many pilots on their pinned channels start the race (all = every pinned channel).",
+  "hu": "Hány pilóta a rögzített csatornáján indítsa a versenyt (mind = minden rögzített csatorna)."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Stop when all have landed",
+  "hu": "Leállítás, ha mind leszálltak"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Stops race tracking by itself when no pinned pilot has been seen for about a minute and a half (VTXs off). A pilot that leaves its VTX on after landing keeps it going.",
+  "hu": "Magától leállítja a versenykövetést, ha kb. másfél percig egyetlen rögzített pilóta sem látszik (VTX-ek kikapcsolva). Ha egy pilóta leszállás után bekapcsolva hagyja a VTX-ét, a követés folytatódik."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "The ESP32-C5 was disconnected",
+  "hu": "Az ESP32-C5 le lett választva"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Connect the ESP32-C5 first.",
+  "hu": "Először csatlakoztasd az ESP32-C5-öt."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Measuring...",
+  "hu": "Mérés..."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Not measured yet",
+  "hu": "Még nincs mérés"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "SNR %1 dB",
+  "hu": "SNR %1 dB"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "someone else on its channel",
+  "hu": "más is van a csatornáján"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Race history",
+  "hu": "Verseny előzményei"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "History",
+  "hu": "Előzmények"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "For the next race: %1. Tell the pilots, then Apply.",
+  "hu": "A következő versenyre: %1. Szólj a pilótáknak, majd Alkalmaz."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "No change needed for the next race: no pilot would clearly do better on another free channel.",
+  "hu": "A következő versenyre nem kell változtatni: egyik pilóta sem járna egyértelműen jobban egy másik szabad csatornán."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pinned for the next race.",
+  "hu": "Rögzítve a következő versenyre."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Apply",
+  "hu": "Alkalmaz"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Waterfall: strongest moment of each sweep, newest on top (faint blue the floor, red a nearby VTX)",
+  "hu": "Vízesés: minden pásztázás legerősebb pillanata, a legújabb felül (halványkék a zajszint, piros egy közeli VTX)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Waterfall: a continuous band is a VTX; scattered dots, a WiFi (in most rows: with traffic)",
+  "hu": "Vízesés: a folytonos sáv VTX; a szórt pontok WiFi (a legtöbb sorban: forgalommal)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pins the new channel instead of the old one (tell the pilot to change it). The other channels keep their history.",
+  "hu": "A régi helyett az új csatornát rögzíti (szólj a pilótának, hogy váltson). A többi csatorna megtartja az előzményeit."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "SNR (median / low)",
+  "hu": "SNR (medián / alacsony)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Dropouts",
+  "hu": "Kiesések"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Intruders",
+  "hu": "Behatolók"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Quality",
+  "hu": "Minőség"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "What to do with each channel: move it (→ new channel, tell the pilot and Apply), or why not. Right-click a row to apply only that one.",
+  "hu": "Mi a teendő az egyes csatornákkal: áthelyezés (→ új csatorna, szólj a pilótának és Alkalmaz), vagy miért nem. Jobb klikk egy soron: csak azt alkalmazza."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Signal-to-noise ratio of its pilot while seen: the median and the worst moments (10th percentile).",
+  "hu": "A pilóta jel-zaj viszonya, amíg látszott: a medián és a legrosszabb pillanatok (10. percentilis)."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Sweeps in which its pilot was missing, between the first and the last time it was seen (take-off and landing do not count).",
+  "hu": "Pásztázások, amelyekben a pilóta hiányzott az első és az utolsó észlelése között (a fel- és leszállás nem számít)."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Share of the sweeps in which someone else's signal overlapped its channel.",
+  "hu": "A pásztázások aránya, amelyekben valaki más jele átfedte a csatornáját."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Average interference on its channel with its pilot's own signal removed. Interference right under the carrier of a pilot that is transmitting cannot be seen.",
+  "hu": "Átlagos interferencia a csatornáján, a saját pilótája jelét levonva. A sugárzó pilóta vivője alatti interferencia nem látható."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Estimate of its video in dB (higher is better): the worst SNR minus what the channel and the dropouts take away. The worst one is highlighted.",
+  "hu": "A videó becslése dB-ben (a nagyobb a jobb): a legrosszabb SNR mínusz amit a csatorna és a kiesések elvesznek belőle. A legrosszabb ki van emelve."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "The adapter was disconnected",
+  "hu": "Az adapter le lett választva"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Channels of this band to analyse: %1 of %2",
+  "hu": "A sáv elemzendő csatornái: %1 / %2"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Choose which channels of this band to analyse",
+  "hu": "Válaszd ki, a sáv mely csatornáit elemezze"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "All",
+  "hu": "Mind"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "None",
+  "hu": "Egyik sem"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "The analysis was stopped",
+  "hu": "Az elemzés leállt"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "The receiver went back to scanning or watching",
+  "hu": "A vevő visszatért a pásztázáshoz vagy a figyeléshez"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "pinned",
+  "hu": "rögzítve"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pinned: %1.",
+  "hu": "Rögzítve: %1."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pinned: untick to let the advice choose this pilot's channel again.",
+  "hu": "Rögzítve: vedd ki a pipát, hogy a javaslat újra választhasson csatornát ennek a pilótának."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "not measured yet",
+  "hu": "még nincs mérve"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "not measured yet: start the analysis",
+  "hu": "még nincs mérve: indítsd el az elemzést"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Tick to pin this channel (it is already given to a pilot).",
+  "hu": "Pipáld be a csatorna rögzítéséhez (már ki van osztva egy pilótának)."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pinned: %1. Suggested for the rest: %2.",
+  "hu": "Rögzítve: %1. Javaslat a többire: %2."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Not enough room for that many pilots with safe spacing next to the pinned channels: unpin some, add bands or fly fewer at once.",
+  "hu": "Nincs elég hely ennyi pilótának biztonságos távolsággal a rögzített csatornák mellett: oldj fel néhányat, adj hozzá sávokat, vagy egyszerre kevesebben repüljenek."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "WiFi seen on channel(s) %1: it counts against the channels it covers, even while quiet.",
+  "hu": "WiFi látható a(z) %1 csatorná(ko)n: a lefedett csatornák ellen számít, akkor is, ha épp csendes."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pinned channels changed by hand",
+  "hu": "A rögzített csatornák kézzel módosítva"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Tracking starts again with %1.",
+  "hu": "A követés újraindul ezzel: %1."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "No pinned channels left",
+  "hu": "Nem maradt rögzített csatorna"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "By hand",
+  "hu": "Kézzel"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Race started",
+  "hu": "A verseny elindult"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "%1. Pinned: %2.",
+  "hu": "%1. Rögzítve: %2."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Race stopped",
+  "hu": "A verseny leállt"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "%1, after %n sweep(s).",
+  "hu": "%1, %n pásztázás után."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Start race",
+  "hu": "Verseny indítása"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Stop race",
+  "hu": "Verseny leállítása"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Stop waiting",
+  "hu": "Várakozás leállítása"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Started by itself: %1 of %2 pilot(s) on their channels",
+  "hu": "Magától indult: %1 / %2 pilóta a csatornáján"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Still on the air: the race will not stop by itself",
+  "hu": "Még adásban: a verseny nem áll le magától"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "The other pilots are no longer seen. If this is not one of your pilots (someone else's VTX near its channel), stop the race by hand.",
+  "hu": "A többi pilóta már nem látszik. Ha ez nem a te pilótád (valaki más VTX-e a csatornája közelében), állítsd le a versenyt kézzel."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Stopped by itself: no pilot on the air for over a minute",
+  "hu": "Magától leállt: több mint egy perce egy pilóta sincs adásban"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Summary (worst video)",
+  "hu": "Összegzés (legrosszabb videó)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Summary",
+  "hu": "Összegzés"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "History (%1)",
+  "hu": "Előzmények (%1)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Channel problem",
+  "hu": "Csatornaprobléma"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Press the button before the start: tracking starts by itself when %n pilot(s) are on their pinned channels.",
+  "hu": "Nyomd meg a gombot a rajt előtt: a követés magától indul, amikor %n pilóta a rögzített csatornáján van."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Press Start race when the race starts.",
+  "hu": "Nyomd meg a Verseny indítása gombot, amikor a verseny indul."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Start the analysis, then press Start race when the race starts.",
+  "hu": "Indítsd el az elemzést, majd nyomd meg a Verseny indítása gombot, amikor a verseny indul."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "For the next race: %1",
+  "hu": "A következő versenyre: %1"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "not seen",
+  "hu": "nem látszik"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Someone else is transmitting on top of it.",
+  "hu": "Valaki más sugároz rá."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Interference or WiFi on its channel.",
+  "hu": "Interferencia vagy WiFi a csatornáján."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Tell the pilot, then Apply (right-click: only this one).",
+  "hu": "Szólj a pilótának, majd Alkalmaz (jobb klikk: csak ez)."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "No better free channel",
+  "hu": "Nincs jobb szabad csatorna"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "No free channel compatible with the other pinned ones would be clearly better: unpin one or add bands.",
+  "hu": "Nincs olyan, a többi rögzítettel összeférő szabad csatorna, amely egyértelműen jobb lenne: oldj fel egyet, vagy adj hozzá sávokat."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Weak video: not the channel",
+  "hu": "Gyenge videó: nem a csatorna miatt"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Weak video on a clean channel: changing channel would not fix it. Check its antennas, VTX power and distance.",
+  "hu": "Gyenge videó tiszta csatornán: a csatornaváltás nem segítene. Ellenőrizd az antennáit, a VTX teljesítményét és a távolságot."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "OK",
+  "hu": "OK"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Which channel to change it to comes when the race stops, for the next one.",
+  "hu": "Hogy melyik csatornára váltson, az a verseny végén derül ki, a következőre."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "The worst video so far",
+  "hu": "Az eddigi legrosszabb videó"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pin the channels you have given to the pilots first (Recommendation tab).",
+  "hu": "Előbb rögzítsd a pilótáknak kiosztott csatornákat (Javaslat fül)."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Waiting for the pilots: %1 of %2 on their pinned channels. Tracking starts by itself.",
+  "hu": "Várakozás a pilótákra: %1 / %2 a rögzített csatornáján. A követés magától indul."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Tracking stopped after %n sweep(s).",
+  "hu": "A követés leállt %n pásztázás után."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Learning the channels: sweep %1 of %2...",
+  "hu": "A csatornák tanulása: %1 / %2 pásztázás..."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Following %n pinned channel(s): %1 sweeps.",
+  "hu": "%n rögzített csatorna követése: %1 pásztázás."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Moved to %1 (%2 MHz)",
+  "hu": "Áthelyezve ide: %1 (%2 MHz)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "%1 is on the air here: taken as yours (if it is not, unpin this channel)",
+  "hu": "%1 adásban van itt: a tiédnek tekintve (ha nem az, oldd fel a csatorna rögzítését)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Spectrum",
+  "hu": "Spektrum"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Channel marks",
+  "hu": "Csatornajelölések"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Average level over the noise floor",
+  "hu": "Átlagos szint a zajszint felett"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Clean",
+  "hu": "Tiszta"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Some interference",
+  "hu": "Némi interferencia"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Bursty interference (WiFi)",
+  "hu": "Lökésszerű interferencia (WiFi)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Busy or noisy",
+  "hu": "Foglalt vagy zajos"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pilot already on the air",
+  "hu": "Már adásban lévő pilóta"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Recommended analog channel",
+  "hu": "Javasolt analóg csatorna"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Recommended HDZero channel",
+  "hu": "Javasolt HDZero csatorna"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Strongest recent burst",
+  "hu": "Legerősebb friss lökés"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Share of the time the channel is hit by intermittent signals (WiFi and similar): they come and go, much stronger than the average, which hides them. 0% = nothing intermittent.",
+  "hu": "Az idő aránya, amikor a csatornát szakaszos jelek (WiFi és hasonlók) érik: jönnek-mennek, sokkal erősebbek az átlagnál, ami elrejti őket. 0% = semmi szakaszos."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Anything on the air is treated as taken, unless it is on a pinned channel or you tick it in the list (only for this analysis). It averages the last sweeps (Remember). No video while it runs.",
+  "hu": "Ami adásban van, azt foglaltnak tekinti, kivéve ha rögzített csatornán van, vagy bepipálod a listában (csak erre az elemzésre). Az utolsó pásztázásokat átlagolja (Megőrzés). Futás közben nincs videó."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Sweep k/N: where it is within the sweeps it remembers. The average slides: it does not start over at N.",
+  "hu": "k/N pásztázás: hol tart a megjegyzett pásztázásokon belül. Az átlag csúszik: N-nél nem kezdődik újra."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "HDZero narrow mode",
+  "hu": "HDZero keskeny mód"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "HDZero in narrow mode takes about 17 MHz instead of 27: more of them fit.",
+  "hu": "A keskeny módú HDZero kb. 17 MHz-et foglal 27 helyett: több fér el belőle."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "On the air (tick yours)",
+  "hu": "Adásban (pipáld be a tieidet)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Pilots the analyzer has seen. Those on a pinned channel are already yours. Tick the other ones that are yours: their channel is not treated as taken and the advice may give them another one.",
+  "hu": "Az elemző által látott pilóták. A rögzített csatornán lévők már a tieid. Pipáld be a többi saját pilótádat: a csatornájukat nem tekinti foglaltnak, és a javaslat adhat nekik másikat."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "(none)",
+  "hu": "(nincs)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Stopped: the receiver went back to scanning or watching.",
+  "hu": "Leállt: a vevő visszatért a pásztázáshoz vagy a figyeléshez."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Bursts",
+  "hu": "Lökések"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Average interference level across the channel width, in dB above the noise floor.",
+  "hu": "Átlagos interferenciaszint a csatorna szélességében, dB-ben a zajszint felett."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Notes",
+  "hu": "Megjegyzések"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Connect the adapter first.",
+  "hu": "Először csatlakoztasd az adaptert."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Analysing %1-%2 MHz...",
+  "hu": "%1-%2 MHz elemzése..."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Ready: choose the bands and press Start analysis.",
+  "hu": "Kész: válaszd ki a sávokat, és nyomd meg az Elemzés indítása gombot."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Apply %1 only",
+  "hu": "Csak %1 alkalmazása"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Apply %1 only (apply the others first)",
+  "hu": "Csak %1 alkalmazása (előbb a többit alkalmazd)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Apply all (%1)",
+  "hu": "Mind alkalmazása (%1)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Remember",
+  "hu": "Megőrzés"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "last %n sweep(s)",
+  "hu": "utolsó %n pásztázás"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "How many recent sweeps the graph and the advice average. Fewer: it follows changes faster but is noisier. More: steadier, slower to forget.",
+  "hu": "Hány friss pásztázást átlagol a grafikon és a javaslat. Kevesebb: gyorsabban követi a változásokat, de zajosabb. Több: stabilabb, lassabban felejt."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Stopped after %n sweep(s).",
+  "hu": "Leállt %n pásztázás után."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Analysing %1-%2 MHz: first sweep...",
+  "hu": "%1-%2 MHz elemzése: első pásztázás..."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Analysing %1-%2 MHz: sweep %3/%4 (%5 in total).",
+  "hu": "%1-%2 MHz elemzése: %3/%4. pásztázás (összesen %5)."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "already in use (%1)",
+  "hu": "már használatban (%1)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "closer than ideal to another pilot",
+  "hu": "az ideálisnál közelebb egy másik pilótához"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "intermodulation from two other pilots lands here",
+  "hu": "két másik pilóta intermodulációja ide esik"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "partly outside the analysed range",
+  "hu": "részben az elemzett tartományon kívül"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "WiFi-like bursts nearby",
+  "hu": "WiFi-szerű lökések a közelben"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "on WiFi network %1 (quiet now, not when it is used)",
+  "hu": "a(z) %1 WiFi-hálózaton (most csendes, de nem amikor használják)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "its edge overlaps WiFi network %1",
+  "hu": "a széle átfedi a(z) %1 WiFi-hálózatot"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "in the block of WiFi %1 (up to %2 MHz): hit if that network uses its whole width",
+  "hu": "a(z) %1 WiFi blokkjában (legfeljebb %2 MHz): érintett, ha az a hálózat a teljes szélességét használja"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "on WiFi network %1 (seen in the last minutes, not right now)",
+  "hu": "a(z) %1 WiFi-hálózaton (az utóbbi percekben látszott, most nem)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "on WiFi network %1 (in use)",
+  "hu": "a(z) %1 WiFi-hálózaton (használatban)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Waiting for the first sweep...",
+  "hu": "Várakozás az első pásztázásra..."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Choose the bands and how many pilots will fly, then start the analysis.",
+  "hu": "Válaszd ki a sávokat és hogy hány pilóta repül, majd indítsd el az elemzést."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Set how many pilots will fly.",
+  "hu": "Állítsd be, hány pilóta fog repülni."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Recommended: %1.",
+  "hu": "Javasolt: %1."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Not enough room for that many pilots in these bands with safe spacing: add bands or fly fewer at once.",
+  "hu": "Nincs elég hely ennyi pilótának ezekben a sávokban biztonságos távolsággal: adj hozzá sávokat, vagy egyszerre kevesebben repüljenek."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "Even the best channels have noticeable interference here.",
+  "hu": "Itt még a legjobb csatornákon is érezhető interferencia van."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "(still learning: let it run a few sweeps)",
+  "hu": "(még tanul: hagyd futni néhány pásztázásig)"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "your pilot %1 is already here",
+  "hu": "a(z) %1 pilótád már itt van"
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "%1 must change to one of the suggested channels (or pin its channel if it stays).",
+  "hu": "%1 váltson a javasolt csatornák egyikére (vagy rögzítsd a csatornáját, ha marad)."
+ },
+ {
+  "context": "ChannelAnalyzer",
+  "source": "%1 must change to the suggested channels (or pin their channels if they stay).",
+  "hu": "%1 váltsanak a javasolt csatornákra (vagy rögzítsd a csatornáikat, ha maradnak)."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Connect the adapter first.",
+  "hu": "Először csatlakoztasd az adaptert."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "ELRS 2.4 GHz",
+  "hu": "ELRS 2,4 GHz"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "I fly",
+  "hu": "Repülés"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Racing",
+  "hu": "Verseny"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Freestyle",
+  "hu": "Freestyle"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Long range",
+  "hu": "Nagy hatótáv"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "What you fly: it changes which packet rates are suggested",
+  "hu": "Mit repülsz: ettől függ, milyen csomagsebességeket javasol"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "ELRS regulatory domain",
+  "hu": "ELRS szabályozási tartomány"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Other ELRS pilots",
+  "hu": "Más ELRS pilóták"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "How many other pilots will fly ELRS 2.4 GHz at the same time as you (not counting you). Their packets hop over the same 80 channels and sometimes meet yours. Pilots already flying while you measure also show in the spectrum as short bursts.",
+  "hu": "Hány másik pilóta repül ELRS 2,4 GHz-en veled egy időben (téged nem számítva). A csomagjaik ugyanazon a 80 csatornán ugrálnak, és néha találkoznak a tieiddel. A mérés közben már repülő pilóták rövid lökésekként a spektrumon is látszanak."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "ISM 2.4 GHz (FCC, most countries)",
+  "hu": "ISM 2,4 GHz (FCC, a legtöbb ország)"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "EU LBT (CE_LBT)",
+  "hu": "EU LBT (CE_LBT)"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "The 2.4 GHz regulatory domain your ELRS firmware was built with (shown as ISM2G4 or CE_LBT). The EU build listens before transmitting above 10 mW and skips the packet when the channel is busy.",
+  "hu": "A 2,4 GHz-es szabályozási tartomány, amellyel az ELRS firmware-ed készült (ISM2G4 vagy CE_LBT néven látszik). Az EU-s build 10 mW felett adás előtt belehallgat, és kihagyja a csomagot, ha a csatorna foglalt."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Average",
+  "hu": "Átlag"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "last %n sweep(s)",
+  "hu": "utolsó %n pásztázás"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "How many recent sweeps the graph and the advice average. Fewer: it follows changes sooner; more: it also catches WiFi that only transmits now and then.",
+  "hu": "Hány friss pásztázást átlagol a grafikon és a javaslat. Kevesebb: hamarabb követi a változásokat; több: azt a WiFi-t is elkapja, amely csak időnként sugároz."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Stop",
+  "hu": "Leállítás"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Start analysis",
+  "hu": "Elemzés indítása"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Stop when the result is steady",
+  "hu": "Leállítás, ha az eredmény stabil"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "On the air",
+  "hu": "Adásban"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Signal",
+  "hu": "Jel"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Frequency",
+  "hu": "Frekvencia"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Peak",
+  "hu": "Csúcs"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Activity",
+  "hu": "Aktivitás"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Ready: press Start analysis.",
+  "hu": "Kész: nyomd meg az Elemzés indítása gombot."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Legend",
+  "hu": "Jelmagyarázat"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Graph:",
+  "hu": "Grafikon:"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "ELRS channels:",
+  "hu": "ELRS csatornák:"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "average level",
+  "hu": "átlagszint"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "peaks",
+  "hu": "csúcsok"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "bursts",
+  "hu": "lökések"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "WiFi network",
+  "hu": "WiFi-hálózat"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "sweep",
+  "hu": "pásztázás"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "clean",
+  "hu": "tiszta"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "busy at times",
+  "hu": "időnként foglalt"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "busy often",
+  "hu": "gyakran foglalt"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "not measured",
+  "hu": "nincs mérve"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "dB over the adapter's noise floor, measured where the adapter is (the drone's receiver in flight may hear more or less). This analyzer measures from 2402 MHz up: the two lowest ELRS channels (2400.4 and 2401.4) are not measured, and near the band edges signals read a few dB low.",
+  "hu": "dB az adapter zajszintje felett, ott mérve, ahol az adapter van (a drón vevője repülés közben többet vagy kevesebbet hallhat). Az elemző 2402 MHz-től felfelé mér: a két legalsó ELRS csatornát (2400,4 és 2401,4) nem méri, és a sávszélek közelében a jelek néhány dB-lel gyengébbnek látszanak."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Analysing %1-%2 MHz...",
+  "hu": "%1-%2 MHz elemzése..."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Stopped after %n sweep(s).",
+  "hu": "Leállt %n pásztázás után."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Stopped: the receiver went back to scanning or watching.",
+  "hu": "Leállt: a vevő visszatért a pásztázáshoz vagy a figyeléshez."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Analysing %1-%2 MHz: %n sweep(s) so far.",
+  "hu": "%1-%2 MHz elemzése: eddig %n pásztázás."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "%1 of 80 ELRS channels measured: %2 clean, %3 busy at times, %4 busy often. About %5 of the hops land on a busy moment.",
+  "hu": "A 80 ELRS csatornából %1 mérve: %2 tiszta, %3 időnként foglalt, %4 gyakran foglalt. Az ugrások kb. %5 része esik foglalt pillanatra."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Other pilots would meet about %1 more.",
+  "hu": "A többi pilóta kb. további %1 találkozást okozna."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Clean band",
+  "hu": "Tiszta sáv"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Some interference",
+  "hu": "Némi interferencia"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Heavy interference",
+  "hu": "Erős interferencia"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Still measuring",
+  "hu": "Mérés folyamatban"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "WiFi channel %1",
+  "hu": "%1. WiFi-csatorna"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "traffic, %1 of the time",
+  "hu": "forgalom, az idő %1 részében"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "beacons only (idle)",
+  "hu": "csak beaconök (tétlen)"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "whole band",
+  "hu": "teljes sáv"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "short bursts in %1 of the channels",
+  "hu": "rövid lökések a csatornák %1 részében"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Continuous signal",
+  "hu": "Folyamatos jel"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "always on",
+  "hu": "mindig bekapcsolva"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Very strong signal nearby",
+  "hu": "Nagyon erős jel a közelben"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Nothing besides noise",
+  "hu": "Csak zaj"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Packet rate:</b> the band is clean: <b>F1000</b> or <b>F500</b> (FLRC, lowest latency) or <b>500 Hz</b> (LoRa). The ELRS documentation recommends 500 Hz or faster for racing.",
+  "hu": "<b>Csomagsebesség:</b> a sáv tiszta: <b>F1000</b> vagy <b>F500</b> (FLRC, legkisebb késleltetés) vagy <b>500 Hz</b> (LoRa). Az ELRS dokumentáció versenyzéshez 500 Hz-et vagy gyorsabbat ajánl."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Packet rate:</b> <b>500 Hz</b> (LoRa: the ELRS documentation notes that 2.4 GHz LoRa handles WiFi noise very well) or <b>D500</b>, which sends every packet twice on 2 different frequencies (higher LQ, a little more latency).",
+  "hu": "<b>Csomagsebesség:</b> <b>500 Hz</b> (LoRa: az ELRS dokumentáció szerint a 2,4 GHz-es LoRa nagyon jól bírja a WiFi-zajt) vagy <b>D500</b>, amely minden csomagot kétszer küld 2 különböző frekvencián (magasabb LQ, kicsit nagyobb késleltetés)."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Packet rate:</b> <b>D250</b> (every packet 4 times across 3 frequencies) or <b>D500</b> (twice on 2 frequencies): higher LQ, a little more latency. Avoid F1000/F500 without repeats.",
+  "hu": "<b>Csomagsebesség:</b> <b>D250</b> (minden csomag 4-szer, 3 frekvencián) vagy <b>D500</b> (kétszer, 2 frekvencián): magasabb LQ, kicsit nagyobb késleltetés. Kerüld az ismétlés nélküli F1000/F500-at."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Packet rate:</b> <b>250 Hz</b> (LoRa, more sensitive) or <b>D500</b> (every packet twice on 2 different frequencies). Avoid F1000.",
+  "hu": "<b>Csomagsebesség:</b> <b>250 Hz</b> (LoRa, érzékenyebb) vagy <b>D500</b> (minden csomag kétszer, 2 különböző frekvencián). Kerüld az F1000-et."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Packet rate:</b> <b>D250</b> (every packet 4 times across 3 frequencies) or <b>150 Hz</b> / <b>100 Hz Full</b> (LoRa, more sensitive).",
+  "hu": "<b>Csomagsebesség:</b> <b>D250</b> (minden csomag 4-szer, 3 frekvencián) vagy <b>150 Hz</b> / <b>100 Hz Full</b> (LoRa, érzékenyebb)."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Packet rate:</b> <b>150 Hz</b> or <b>100 Hz Full</b> for range with good response; <b>50 Hz</b> for the most range (the best sensitivity).",
+  "hu": "<b>Csomagsebesség:</b> <b>150 Hz</b> vagy <b>100 Hz Full</b> a hatótávhoz jó reakcióval; <b>50 Hz</b> a legnagyobb hatótávhoz (legjobb érzékenység)."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Estimate from what was measured and %n other pilot(s) flying the same mode. A packet that meets another pilot's is often still received if it arrives stronger: take it as an upper bound.",
+  "hu": "Becslés a mértekből és %n, ugyanabban a módban repülő másik pilótából. A másik pilótáéval találkozó csomag gyakran mégis megérkezik, ha erősebb: tekintsd felső korlátnak."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Estimate from what was measured: with repeats (D250, D500) a packet is lost only if every frequency it goes out on is busy.",
+  "hu": "Becslés a mértekből: ismétléssel (D250, D500) egy csomag csak akkor vész el, ha minden frekvencia, amin kimegy, foglalt."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Mode",
+  "hu": "Mód"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Modulation",
+  "hu": "Moduláció"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Sensitivity",
+  "hu": "Érzékenység"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Packets lost (estimate)",
+  "hu": "Elveszett csomagok (becslés)"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "only Gemini TX modules; Switch if the receiver is not true diversity",
+  "hu": "csak Gemini TX moduloknál; Switch, ha a vevő nem valódi diversity"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "a starting point, not from the ELRS documentation: never above your legal limit",
+  "hu": "kiindulópont, nem az ELRS dokumentációból: soha ne lépd túl a törvényes határt"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Race turns telemetry off while armed",
+  "hu": "A Race élesítve kikapcsolja a telemetriát"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "In your radio's ExpressLRS Lua script:",
+  "hu": "A rádiód ExpressLRS Lua szkriptjében:"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Gemini:</b> with a Gemini TX module and a true-diversity receiver, every packet goes out at once on two frequencies 40 MHz apart: a hop that lands on a WiFi burst or on another pilot's packet is not lost. It raises LQ, not range. The ELRS documentation recommends it for events with 6-8 pilots. With a single-antenna receiver, leave the TX in Switch mode.",
+  "hu": "<b>Gemini:</b> Gemini TX modullal és valódi diversity vevővel minden csomag egyszerre két, 40 MHz-re lévő frekvencián megy ki: a WiFi-lökésre vagy egy másik pilóta csomagjára eső ugrás nem vész el. Az LQ-t növeli, nem a hatótávot. Az ELRS dokumentáció 6-8 pilótás eseményekre ajánlja. Egyantennás vevővel hagyd a TX-et Switch módban."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>%n other pilot(s):</b> about %1 of your packets would meet one of theirs on the same channel at the same moment (all on 500 Hz; less with F500, which is on the air for less time). Use your own binding phrase, never a common one: it sets your hop sequence. Turn off the radios of pilots who are not flying: a handset left on in the pits still transmits.",
+  "hu": "<b>%n másik pilóta:</b> a csomagjaid kb. %1 része találkozna valamelyikük csomagjával ugyanazon a csatornán ugyanabban a pillanatban (mind 500 Hz-en; F500-zal kevesebb, mert rövidebb ideig van adásban). Saját binding phrase-t használj, sosem közöset: ez határozza meg az ugrási sorrendet. Kapcsold ki a nem repülő pilóták rádióját: a boxban bekapcsolva hagyott távirányító is sugároz."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Dynamic Power:</b> set Max Power with some headroom (within your legal limit) and Dynamic to Dyn: the TX lowers power while the link is good and jumps to the maximum when LQ drops. It needs telemetry (not with Telem Ratio Off or Race); with an AUX switch, switch low forces Max Power.",
+  "hu": "<b>Dynamic Power:</b> állítsd a Max Powert némi tartalékkal (a törvényes határon belül), a Dynamicot pedig Dyn-re: a TX csökkenti a teljesítményt, amíg jó a kapcsolat, és maximumra ugrik, ha az LQ esik. Telemetria kell hozzá (Telem Ratio Off vagy Race mellett nem megy); AUX kapcsolóval az alsó állás Max Powert kényszerít."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>EU LBT (CE_LBT):</b> above 10 mW the radios listen before transmitting and skip the packet when the channel is busy (EN 300 328). With this much activity more packets are skipped: fly closer, or remove the sources nearby.",
+  "hu": "<b>EU LBT (CE_LBT):</b> 10 mW felett a rádiók adás előtt belehallgatnak, és kihagyják a csomagot, ha a csatorna foglalt (EN 300 328). Ekkora forgalomnál több csomag marad ki: repülj közelebb, vagy távolítsd el a közeli forrásokat."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>WiFi:</b> strong network on channel %1 (%n network(s)). If it is yours (router, phone hotspot, goggles' or DVR WiFi, a laptop), turn its 2.4 GHz off or move it to 5 GHz. If not, move away from it: distance helps more than any setting. ELRS hops over the whole band, so a WiFi channel cannot be avoided by choosing ELRS channels.",
+  "hu": "<b>WiFi:</b> erős hálózat a(z) %1 csatornán (%n hálózat). Ha a tiéd (router, telefonos hotspot, szemüveg vagy DVR WiFi-je, laptop), kapcsold ki a 2,4 GHz-et, vagy tedd át 5 GHz-re. Ha nem, menj távolabb tőle: a távolság többet segít bármilyen beállításnál. Az ELRS a teljes sávon ugrál, így ELRS-csatornák választásával a WiFi-csatorna nem kerülhető el."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>ELRS's own WiFi:</b> the TX module (Enable WiFi), the VRx backpack (Enable VRX WiFi) and the receiver use 2.4 GHz WiFi for updates. The receiver turns its WiFi on by itself if it gets no link for a while (60 s with the default options): power the receiver with the TX already on, and do not leave any of them in WiFi mode while flying.",
+  "hu": "<b>Az ELRS saját WiFi-je:</b> a TX modul (Enable WiFi), a VRx backpack (Enable VRX WiFi) és a vevő 2,4 GHz-es WiFi-t használ a frissítésekhez. A vevő magától bekapcsolja a WiFi-t, ha egy ideig nincs kapcsolata (alapbeállítással 60 s): a vevőt már bekapcsolt TX mellett kapcsold be, és repülés közben egyiket se hagyd WiFi módban."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Antennas</b> (common practice, not from the ELRS documentation): the receiver's at 90° to each other, out of the carbon frame and away from the VTX antenna and the power wires; the TX antenna not hidden behind your body.",
+  "hu": "<b>Antennák</b> (bevett gyakorlat, nem az ELRS dokumentációból): a vevő antennái egymásra 90°-ban, a karbonvázon kívül, távol a VTX antennától és a tápvezetékektől; a TX antenna ne legyen a tested mögött."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Telemetry ratio:</b> the ELRS documentation recommends <b>Race</b> for racing: while armed, every packet goes to your sticks (without telemetry there is no Dynamic Power).",
+  "hu": "<b>Telemetriaarány:</b> az ELRS dokumentáció versenyzéshez a <b>Race</b>-t ajánlja: élesítve minden csomag a botjaidé (telemetria nélkül nincs Dynamic Power)."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Telemetry ratio:</b> <b>Std</b> (it follows the packet rate). Every telemetry packet is one your sticks do not get (1:64 = one in 64), so do not raise it in a busy band.",
+  "hu": "<b>Telemetriaarány:</b> <b>Std</b> (a csomagsebességet követi). Minden telemetriacsomag egy olyan, amit a botjaid nem kapnak meg (1:64 = minden 64.-ből egy), ezért foglalt sávban ne emeld."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Another band:</b> 2.4 GHz is very busy here. If you always fly at this spot, ELRS on 900 MHz (868/915) does not share the band with WiFi; with LR1121 hardware, GemX sends on 900 MHz and 2.4 GHz at once.",
+  "hu": "<b>Másik sáv:</b> itt a 2,4 GHz nagyon foglalt. Ha mindig ezen a helyen repülsz, a 900 MHz-es (868/915) ELRS nem osztozik a sávon a WiFi-vel; LR1121 hardverrel a GemX egyszerre küld 900 MHz-en és 2,4 GHz-en."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>About the Lua settings:</b> the script hides the rates your radio cannot use: pick another one from the table. The names are for SX1280 modules; LR1121 modules have DK250 and DK500 instead of D250 and D500, and no F500 (use 500Hz). Leave the other settings as they are: they do not depend on how busy the band is.",
+  "hu": "<b>A Lua beállításokról:</b> a szkript elrejti azokat a sebességeket, amelyeket a rádiód nem tud: válassz másikat a táblázatból. A nevek SX1280 modulokra vonatkoznak; az LR1121 modulokon D250 és D500 helyett DK250 és DK500 van, F500 pedig nincs (használd az 500Hz-et). A többi beállítást hagyd úgy, ahogy van: nem függenek a sáv foglaltságától."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "From the ExpressLRS documentation:",
+  "hu": "Az ExpressLRS dokumentációból:"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Packet rate:</b> <b>250 Hz</b> or <b>500 Hz</b> (LoRa): good range and response. F500 also works in a clean band.",
+  "hu": "<b>Csomagsebesség:</b> <b>250 Hz</b> vagy <b>500 Hz</b> (LoRa): jó hatótáv és reakció. Tiszta sávban az F500 is működik."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Why, and more advice",
+  "hu": "Miért, és további tanácsok"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Stop the analysis by itself once the average holds %n sweeps, it has run for at least %1 s and the verdict and the suggestions have not changed for %2 s; and after %3 s in any case.",
+  "hu": "Az elemzés magától leáll, ha az átlag %n pásztázást tartalmaz, legalább %1 s-ig futott, és az értékelés és a javaslatok %2 s óta nem változtak; %3 s után pedig mindenképp."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Not measured yet",
+  "hu": "Még nincs mérés"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "the verdict",
+  "hu": "az értékelés"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "which suggestions apply",
+  "hu": "mely javaslatok érvényesek"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Stopped by itself after %n sweep(s): the suggestions had not changed for %1 s. Start again to measure anew.",
+  "hu": "Magától leállt %n pásztázás után: a javaslatok %1 s óta nem változtak. Új méréshez indítsd újra."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Stopped by itself after %1 s: the band keeps changing (last change: %2), so the suggestions cover what was seen in that time. Start again to measure anew.",
+  "hu": "Magától leállt %1 s után: a sáv folyamatosan változik (utolsó változás: %2), így a javaslatok az ez idő alatt látottakat fedik le. Új méréshez indítsd újra."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Hopping signals (ELRS, Bluetooth, other radios)",
+  "hu": "Ugráló jelek (ELRS, Bluetooth, más rádiók)"
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Packet rate:</b> <b>50 Hz</b> or <b>100 Hz Full</b> (LoRa, the most sensitive): the link margin is what keeps you flying through the interference.",
+  "hu": "<b>Csomagsebesség:</b> <b>50 Hz</b> vagy <b>100 Hz Full</b> (LoRa, a legérzékenyebb): a kapcsolati tartalék tart a levegőben az interferencián át."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Packet rate:</b> <b>50 Hz</b>. For long range here, consider ELRS on 900 MHz instead.",
+  "hu": "<b>Csomagsebesség:</b> <b>50 Hz</b>. Nagy hatótávhoz itt inkább a 900 MHz-es ELRS-t fontold meg."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Set it on the ground, never in flight: changing the packet rate drops the link. If you come from a Full rate, turn the receiver off first, because Switch Mode changes too.",
+  "hu": "A földön állítsd be, sose repülés közben: a csomagsebesség váltása megszakítja a kapcsolatot. Ha Full sebességről jössz, előbb kapcsold ki a vevőt, mert a Switch Mode is változik."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Other radios:</b> short bursts all over the band: Bluetooth, other radio links or other pilots' ELRS. ELRS hops past them; make sure every pilot uses their own binding phrase. If it is your own radio, turn it and the receiver off while measuring: your own link is not interference, but it hides what else is on the air (it hid two WiFi networks in a test).",
+  "hu": "<b>Más rádiók:</b> rövid lökések az egész sávban: Bluetooth, más rádiókapcsolatok vagy más pilóták ELRS-e. Az ELRS átugrik rajtuk; ügyelj rá, hogy minden pilóta saját binding phrase-t használjon. Ha a saját rádiód, mérés közben kapcsold ki azt és a vevőt: a saját kapcsolatod nem interferencia, de elrejti, mi más van még adásban (egy tesztben két WiFi-hálózatot rejtett el)."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Continuous signal</b> at %1-%2 MHz (not WiFi): it could be a 2.4 GHz analog video transmitter, a wireless camera or a baby monitor. ELRS loses every hop that lands there: find it and turn it off, or move away from it.",
+  "hu": "<b>Folyamatos jel</b> %1-%2 MHz-en (nem WiFi): lehet 2,4 GHz-es analóg videoadó, vezeték nélküli kamera vagy bébiőr. Az ELRS minden oda eső ugrást elveszít: keresd meg és kapcsold ki, vagy menj távolabb tőle."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "<b>Very strong signal</b> (%1 dB over the noise) at %2 MHz: something transmits very close to the adapter. A transmitter that close can deafen a receiver even outside its own channel: keep the receiver's antennas away from the VTX and other radios, and the TX module away from phones and routers.",
+  "hu": "<b>Nagyon erős jel</b> (%1 dB a zaj felett) %2 MHz-en: valami nagyon közel sugároz az adapterhez. Ilyen közeli adó a saját csatornáján kívül is megsüketítheti a vevőt: a vevő antennáit tartsd távol a VTX-től és más rádióktól, a TX modult pedig a telefonoktól és routerektől."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Wait for a few sweeps: the suggestions need most of the band measured.",
+  "hu": "Várj néhány pásztázást: a javaslatokhoz a sáv nagy részének mérve kell lennie."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "Press Start analysis. In a couple of sweeps (a few seconds) you will see how busy each ELRS channel is and how to set up ELRS for it.",
+  "hu": "Nyomd meg az Elemzés indítása gombot. Néhány pásztázás (pár másodperc) után látod, mennyire foglalt az egyes ELRS csatornák, és hogyan állítsd be hozzá az ELRS-t."
+ },
+ {
+  "context": "ElrsAnalyzer",
+  "source": "ELRS hops over all 80 channels in an order set by the binding phrase, and no channel can be left out: what you can choose is how robust each packet is, the power and where the antennas go.",
+  "hu": "Az ELRS mind a 80 csatornán ugrál a binding phrase által meghatározott sorrendben, és egyetlen csatorna sem hagyható ki: azt választhatod meg, mennyire robusztus egy csomag, mekkora a teljesítmény, és hova kerülnek az antennák."
+ },
+ {
+  "context": "FreqCursor",
+  "source": "avg %1 dB · peak %2 dB",
+  "hu": "átl. %1 dB · csúcs %2 dB"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Desktop shortcut created",
+  "hu": "Asztali parancsikon létrehozva"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Could not create the shortcut.",
+  "hu": "Nem sikerült létrehozni a parancsikont."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Experimental mode: other digital signals (DJI...) are listed too",
+  "hu": "Kísérleti mód: más digitális jelek (DJI...) is megjelennek a listában"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Scan 5.8 GHz",
+  "hu": "5,8 GHz pásztázása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Stop",
+  "hu": "Leállítás"
+ },
+ {
+  "context": "MainWindow",
+  "source": "E&xperimental mode",
+  "hu": "&Kísérleti mód"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Features still being tested: the scan also lists the other digital signals (DJI, HDZero narrow...), so you can see which channels are taken and record their signal in developer mode. HDZero is always listed.",
+  "hu": "Még tesztelés alatt álló funkciók: a pásztázás a többi digitális jelet is listázza (DJI, HDZero keskeny...), így látod, mely csatornák foglaltak, és fejlesztői módban rögzítheted a jelüket. A HDZero mindig megjelenik."
+ },
+ {
+  "context": "MainWindow",
+  "source": "An analyzer is using the adapter to measure: there is no video until it stops.",
+  "hu": "Egy elemző méréshez használja az adaptert: amíg le nem áll, nincs videó."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Stop the analysis",
+  "hu": "Elemzés leállítása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "HDZero on %1: looking for the picture...\n\nIt needs 40 MS/s on a USB 3 port. If no picture comes, move the drone further away or lower its power: too strong a signal also loses it.",
+  "hu": "HDZero itt: %1: kép keresése...\n\nUSB 3 porton 40 MS/s kell hozzá. Ha nem jön kép, vidd távolabb a drónt, vagy csökkentsd a teljesítményét: a túl erős jel is elveszhet."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Stop recording the &video",
+  "hu": "&Videófelvétel leállítása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Start recording the &video",
+  "hu": "&Videófelvétel indítása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Record IQ 5 s",
+  "hu": "IQ felvétel 5 s"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Pilots found (click to watch):",
+  "hu": "Talált pilóták (kattints a nézéshez):"
+ },
+ {
+  "context": "MainWindow",
+  "source": "%1\n\nClick to control it",
+  "hu": "%1\n\nKattints a vezérléséhez"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Stopped: the 2.4 GHz analyzer (ELRS) is using the adapter.",
+  "hu": "Leállt: a 2,4 GHz-es elemző (ELRS) használja az adaptert."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Scan 1 channel",
+  "hu": "1 csatorna pásztázása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Scan %1 channels",
+  "hu": "%1 csatorna pásztázása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Sweep the whole 5.3-5.9 GHz range",
+  "hu": "A teljes 5,3-5,9 GHz-es tartomány pásztázása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Choose which channels to scan",
+  "hu": "Válaszd ki, mely csatornákat pásztázza"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Manual channel...",
+  "hu": "Kézi csatorna..."
+ },
+ {
+  "context": "MainWindow",
+  "source": "40 MS/s (USB 3)",
+  "hu": "40 MS/s (USB 3)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Sample rate while watching a channel. 20 MS/s gives the same picture; 40 MS/s needs USB 3 and a fast host.",
+  "hu": "Mintavételi sebesség csatorna figyelésekor. A 20 MS/s ugyanazt a képet adja; a 40 MS/s-hoz USB 3 és gyors gép kell."
+ },
+ {
+  "context": "MainWindow",
+  "source": "AGC",
+  "hu": "AGC"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Receiver gain: automatic (AGC) or fixed.",
+  "hu": "A vevő erősítése: automatikus (AGC) vagy rögzített."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Sample rate",
+  "hu": "Mintavételi sebesség"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Sharp",
+  "hu": "Éles"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Smooth",
+  "hu": "Sima"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Colour",
+  "hu": "Színes"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Black and white",
+  "hu": "Fekete-fehér"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Gain",
+  "hu": "Erősítés"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&File",
+  "hu": "&Fájl"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Take a &snapshot",
+  "hu": "&Pillanatkép készítése"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Snapshots folder",
+  "hu": "Pillanatképek mappája"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Videos folder",
+  "hu": "Videók mappája"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Open",
+  "hu": "Megnyitás"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Change...",
+  "hu": "Módosítás..."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Open &recordings folder",
+  "hu": "&Felvételek mappájának megnyitása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Open &log folder",
+  "hu": "&Naplómappa megnyitása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Create &desktop shortcut",
+  "hu": "&Asztali parancsikon létrehozása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Install adapter &driver (WinUSB)...",
+  "hu": "Adapter &illesztőprogram telepítése (WinUSB)..."
+ },
+ {
+  "context": "MainWindow",
+  "source": "&Quit",
+  "hu": "&Kilépés"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&View",
+  "hu": "&Nézet"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Picture shape",
+  "hu": "Képarány"
+ },
+ {
+  "context": "MainWindow",
+  "source": "4:3 (standard analog)",
+  "hu": "4:3 (szabványos analóg)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "16:9 (camera in widescreen mode)",
+  "hu": "16:9 (kamera szélesvásznú módban)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Stretch to the window",
+  "hu": "Nyújtás az ablakhoz"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Crop the borders (overscan)",
+  "hu": "Szélek levágása (overscan)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Hide the dirty edges of the analog picture, as a TV does (3 % per side)",
+  "hu": "Az analóg kép piszkos széleinek elrejtése, ahogy a tévé is teszi (oldalanként 3 %)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&Mosaic: every receiver at once",
+  "hu": "&Mozaik: minden vevő egyszerre"
+ },
+ {
+  "context": "MainWindow",
+  "source": "With several receivers (the adapter and ESP32-C5 boards), the picture of each one side by side. The panel on the left controls the highlighted one: click another picture to control it.",
+  "hu": "Több vevővel (az adapter és ESP32-C5 kártyák) mindegyik képe egymás mellett. A bal oldali panel a kiemeltet vezérli: kattints egy másik képre a vezérléséhez."
+ },
+ {
+  "context": "MainWindow",
+  "source": "&Theme",
+  "hu": "&Téma"
+ },
+ {
+  "context": "MainWindow",
+  "source": "System",
+  "hu": "Rendszer"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Light",
+  "hu": "Világos"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Dark",
+  "hu": "Sötét"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Full screen\tF",
+  "hu": "Teljes képernyő\tF"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&Options",
+  "hu": "&Beállítások"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&Connect the adapter on startup",
+  "hu": "Az adapter &csatlakoztatása induláskor"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&Developer mode",
+  "hu": "&Fejlesztői mód"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Shows sample rate, gain, IQ recording and the receiver's technical data",
+  "hu": "Mutatja a mintavételi sebességet, az erősítést, az IQ felvételt és a vevő műszaki adatait"
+ },
+ {
+  "context": "MainWindow",
+  "source": "When Video is first opened",
+  "hu": "Amikor először nyílik meg a Videó"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Go back to the &last channel",
+  "hu": "Vissza az &utolsó csatornára"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&Scan the bands",
+  "hu": "A sávok &pásztázása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&Language",
+  "hu": "&Nyelv"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&System default",
+  "hu": "&Rendszer alapértelmezése"
+ },
+ {
+  "context": "MainWindow",
+  "source": "An analyzer is using the ESP32-C5 to measure: there is no video until it stops.",
+  "hu": "Egy elemző méréshez használja az ESP32-C5-öt: amíg le nem áll, nincs videó."
+ },
+ {
+  "context": "MainWindow",
+  "source": "No adapter connected",
+  "hu": "Nincs adapter csatlakoztatva"
+ },
+ {
+  "context": "MainWindow",
+  "source": "No ESP32-C5 connected",
+  "hu": "Nincs ESP32-C5 csatlakoztatva"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Install the ESP32-C5 &firmware (pitscope-c5)",
+  "hu": "Az ESP32-C5 &firmware telepítése (pitscope-c5)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Connect ESP32-C5",
+  "hu": "ESP32-C5 csatlakoztatása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&Help",
+  "hu": "&Súgó"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&Manual and source code (GitHub)",
+  "hu": "&Kézikönyv és forráskód (GitHub)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "&About %1",
+  "hu": "&A(z) %1 névjegye"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Connecting...",
+  "hu": "Csatlakozás..."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Disconnect",
+  "hu": "Leválasztás"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Digital signal, %1 MHz wide: its video cannot be shown (this program decodes analog video and HDZero only). In developer mode you can record its raw signal (Record IQ).",
+  "hu": "Digitális jel, %1 MHz széles: a videója nem jeleníthető meg (ez a program csak analóg videót és HDZerót dekódol). Fejlesztői módban rögzítheted a nyers jelét (IQ felvétel)."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Connect adapter",
+  "hu": "Adapter csatlakoztatása"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Picture: Sharp has more detail (the OSD can be read), but not every line is refreshed in each picture; Smooth refreshes almost every line, with less detail. Black and white leaves out the board's colour.",
+  "hu": "Kép: az Éles részletesebb (az OSD olvasható), de nem minden sor frissül minden képen; a Sima szinte minden sort frissít, kevesebb részlettel. A Fekete-fehér kihagyja a kártya színét."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Connecting to the adapter...",
+  "hu": "Csatlakozás az adapterhez..."
+ },
+ {
+  "context": "MainWindow",
+  "source": "%1 on %2, %3 MHz wide.\n\nIt is digital video: this program shows analog video only and cannot decode it.\nIn developer mode (Options menu), \"Record IQ\" saves the raw signal for analysis.",
+  "hu": "%1 itt: %2, %3 MHz széles.\n\nEz digitális videó: ez a program csak analóg videót mutat, és nem tudja dekódolni.\nFejlesztői módban (Beállítások menü) az „IQ felvétel” elmenti a nyers jelet elemzéshez."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Adapter ready. Scan or pick a channel.",
+  "hu": "Az adapter kész. Pásztázz, vagy válassz csatornát."
+ },
+ {
+  "context": "MainWindow",
+  "source": "The driver installer (driver\\windows-driver.ps1) was not found.",
+  "hu": "Az illesztőprogram-telepítő (driver\\windows-driver.ps1) nem található."
+ },
+ {
+  "context": "MainWindow",
+  "source": "The driver installer next to the program (driver\\windows-driver.ps1 and its .inf) is not the one of this version, or it has been modified: it will not be run as administrator. Download the program again.",
+  "hu": "A program melletti illesztőprogram-telepítő (driver\\windows-driver.ps1 és az .inf fájlja) nem ehhez a verzióhoz tartozik, vagy módosították: nem lesz rendszergazdaként futtatva. Töltsd le újra a programot."
+ },
+ {
+  "context": "MainWindow",
+  "source": "This installs the WinUSB driver for the adapter, once. Windows will ask for administrator permission.\n\nIt creates a local certificate to sign the driver (its private key is deleted right after signing) and adds it to the trusted stores of this PC; it replaces Zadig and survives unplugging the adapter. It can be removed with the same script and -Uninstall.\n\nClose this program after installing and unplug and replug the adapter. Continue?",
+  "hu": "Ez egyszer telepíti az adapter WinUSB illesztőprogramját. A Windows rendszergazdai engedélyt fog kérni.\n\nLétrehoz egy helyi tanúsítványt az illesztőprogram aláírásához (a privát kulcsa az aláírás után azonnal törlődik), és hozzáadja a gép megbízható tárolóihoz; a Zadigot váltja ki, és az adapter kihúzása után is megmarad. Ugyanezzel a szkripttel, -Uninstall kapcsolóval eltávolítható.\n\nTelepítés után zárd be a programot, és húzd ki, majd dugd vissza az adaptert. Folytatod?"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Driver installation cancelled",
+  "hu": "Az illesztőprogram telepítése megszakítva"
+ },
+ {
+  "context": "MainWindow",
+  "source": "About %1",
+  "hu": "A(z) %1 névjegye"
+ },
+ {
+  "context": "MainWindow",
+  "source": "<h3>%1 %2</h3><p>FPV channel analyzer and race assistant with an analog 5.8 GHz video receiver, using an RTL8812BU USB WiFi adapter, for Windows and Linux.</p><p>Independent app based on <a href='https://github.com/gilankpam/kepyur'>kepyur</a> (gilankpam), whose analog video decoder it uses, with <a href='https://github.com/gilankpam/wifi-sdr'>wifi-sdr</a>, <a href='https://github.com/snokvist/devourer'>devourer</a> and libusb.</p><p>GPL-2.0 license &middot; <a href='%3'>%3</a></p>",
+  "hu": "<h3>%1 %2</h3><p>FPV csatornaelemző és versenyasszisztens 5,8 GHz-es analóg videovevővel, RTL8812BU USB WiFi adapterrel, Windowsra és Linuxra.</p><p>Független alkalmazás a <a href='https://github.com/gilankpam/kepyur'>kepyur</a> (gilankpam) alapján, amelynek analóg videodekóderét használja, a <a href='https://github.com/gilankpam/wifi-sdr'>wifi-sdr</a>, a <a href='https://github.com/snokvist/devourer'>devourer</a> és a libusb mellett.</p><p>GPL-2.0 licenc &middot; <a href='%3'>%3</a></p>"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Folder for the videos",
+  "hu": "Mappa a videóknak"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Folder for the snapshots",
+  "hu": "Mappa a pillanatképeknek"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Videos will be saved in %1",
+  "hu": "A videók ide lesznek mentve: %1"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Snapshots will be saved in %1",
+  "hu": "A pillanatképek ide lesznek mentve: %1"
+ },
+ {
+  "context": "MainWindow",
+  "source": "No picture to capture",
+  "hu": "Nincs rögzíthető kép"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Could not create the folder %1.",
+  "hu": "Nem sikerült létrehozni a mappát: %1."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Could not save the snapshot to %1",
+  "hu": "Nem sikerült menteni a pillanatképet ide: %1"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Snapshot saved: %1",
+  "hu": "Pillanatkép mentve: %1"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Finishing the video...",
+  "hu": "A videó lezárása..."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Only %1 MB free in %2: the video takes about 60 MB per minute.",
+  "hu": "Csak %1 MB szabad itt: %2: a videó percenként kb. 60 MB."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Recording video to %1",
+  "hu": "Videófelvétel ide: %1"
+ },
+ {
+  "context": "MainWindow",
+  "source": "The disk is almost full (%1 MB free): the video recording was stopped.\n\n%2",
+  "hu": "A lemez majdnem megtelt (%1 MB szabad): a videófelvétel leállt.\n\n%2"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Video saved: %1 (%2 s, %3 MB)",
+  "hu": "Videó mentve: %1 (%2 s, %3 MB)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "%n frame(s) lost: the encoder could not keep up",
+  "hu": "%n képkocka elveszett: a kódoló nem bírta a tempót"
+ },
+ {
+  "context": "MainWindow",
+  "source": "No video recorded: no picture was received",
+  "hu": "Nem készült videó: nem érkezett kép"
+ },
+ {
+  "context": "MainWindow",
+  "source": "The video recording stopped because of an error:\n%1\n\nWhat was recorded until then was saved in %2",
+  "hu": "A videófelvétel hiba miatt leállt:\n%1\n\nAz addig rögzítettek ide lettek mentve: %2"
+ },
+ {
+  "context": "MainWindow",
+  "source": "The video recording failed:\n%1\n\n%2",
+  "hu": "A videófelvétel nem sikerült:\n%1\n\n%2"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Snapshot",
+  "hu": "Pillanatkép"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Save the current picture as PNG (S). Folder: %1",
+  "hu": "Az aktuális kép mentése PNG-ként (S). Mappa: %1"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Recording to %1. Press again (R) to stop.",
+  "hu": "Felvétel ide: %1. Leállításhoz nyomd meg újra (R)."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Record video",
+  "hu": "Videó rögzítése"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Record the picture to an MP4 file (R); press again to stop. Folder: %1",
+  "hu": "A kép rögzítése MP4 fájlba (R); leállításhoz nyomd meg újra. Mappa: %1"
+ },
+ {
+  "context": "MainWindow",
+  "source": "This build cannot record video: it was compiled without FFmpeg (libavcodec).",
+  "hu": "Ez a build nem tud videót rögzíteni: FFmpeg (libavcodec) nélkül fordították."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Adapter ready",
+  "hu": "Az adapter kész"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Could not open the adapter",
+  "hu": "Nem sikerült megnyitni az adaptert"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Recording...",
+  "hu": "Felvétel..."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Saves 5 s of the raw signal of the channel being watched (about %1 MB at %2 MS/s), for analysis or replay with kepyur's kp_replay. A .sigmf-meta file next to it opens it in inspectrum, GNU Radio or Universal Radio Hacker.",
+  "hu": "A figyelt csatorna nyers jeléből 5 s-ot ment (kb. %1 MB %2 MS/s-on), elemzéshez vagy visszajátszáshoz a kepyur kp_replay eszközével. A mellette lévő .sigmf-meta fájllal megnyitható inspectrumban, GNU Radióban vagy Universal Radio Hackerben."
+ },
+ {
+  "context": "MainWindow",
+  "source": "At %1 MS/s only about %2 MHz of this %3 MHz wide signal fit: choose 40 MS/s to record all of it.",
+  "hu": "%1 MS/s-on ebből a %3 MHz széles jelből csak kb. %2 MHz fér bele: a teljeshez válaszd a 40 MS/s-ot."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Not enough free space in %1: the recording needs about %2 MB and there are %3 MB free.",
+  "hu": "Nincs elég szabad hely itt: %1: a felvételhez kb. %2 MB kell, és %3 MB szabad."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Recording %1 s (about %2 MB) to %3.cs16...",
+  "hu": "%1 s felvétele (kb. %2 MB) ide: %3.cs16..."
+ },
+ {
+  "context": "MainWindow",
+  "source": "WARNING: at %1 MS/s only part of this %2 MHz wide signal is recorded.",
+  "hu": "FIGYELEM: %1 MS/s-on ennek a %2 MHz széles jelnek csak egy része kerül rögzítésre."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Recorded: %1 (%2 MB)",
+  "hu": "Rögzítve: %1 (%2 MB)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "WARNING: %n gap(s) in the stream, listed in the .json",
+  "hu": "FIGYELEM: %n hézag a folyamban, a .json-ban felsorolva"
+ },
+ {
+  "context": "MainWindow",
+  "source": "incomplete, the channel was left while recording",
+  "hu": "hiányos, felvétel közben elhagyta a csatornát"
+ },
+ {
+  "context": "MainWindow",
+  "source": "the file could not be created, see the log (File > Open log folder)",
+  "hu": "a fájlt nem sikerült létrehozni, lásd a naplót (Fájl > Naplómappa megnyitása)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Recording failed: %1",
+  "hu": "A felvétel nem sikerült: %1"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Adapter disconnected",
+  "hu": "Adapter leválasztva"
+ },
+ {
+  "context": "MainWindow",
+  "source": "HDZero",
+  "hu": "HDZero"
+ },
+ {
+  "context": "MainWindow",
+  "source": "HDZero narrow",
+  "hu": "HDZero keskeny"
+ },
+ {
+  "context": "MainWindow",
+  "source": "digital %1 MHz",
+  "hu": "digitális %1 MHz"
+ },
+ {
+  "context": "MainWindow",
+  "source": "DJI %1 MHz",
+  "hu": "DJI %1 MHz"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Stopped: the 5.8 GHz analyzer (video) is using the adapter.",
+  "hu": "Leállt: az 5,8 GHz-es elemző (videó) használja az adaptert."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Analyzer running: no video until it stops",
+  "hu": "Elemző fut: amíg le nem áll, nincs videó"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Analyzer stopped",
+  "hu": "Elemző leállt"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Press \"%1\" and then \"Scan\".\n\nF / double-click: full screen   O: OSD   Esc: leave full screen\nS: snapshot   R: record video",
+  "hu": "Nyomd meg: „%1”, majd „Pásztázás”.\n\nF / dupla kattintás: teljes képernyő   O: OSD   Esc: kilépés a teljes képernyőből\nS: pillanatkép   R: videó rögzítése"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Connecting to the ESP32-C5...",
+  "hu": "Csatlakozás az ESP32-C5-höz..."
+ },
+ {
+  "context": "MainWindow",
+  "source": "ESP32-C5 ready. Scan or pick a channel.",
+  "hu": "Az ESP32-C5 kész. Pásztázz, vagy válassz csatornát."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Could not open the adapter:\n%1\n\nPlug it in and press \"%2\".",
+  "hu": "Nem sikerült megnyitni az adaptert:\n%1\n\nDugd be, és nyomd meg: „%2”."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Could not open the ESP32-C5:\n%1\n\nPlug it in and press \"%2\".",
+  "hu": "Nem sikerült megnyitni az ESP32-C5-öt:\n%1\n\nDugd be, és nyomd meg: „%2”."
+ },
+ {
+  "context": "MainWindow",
+  "source": "%1 MHz is between several standard channels (%2): from the frequency alone it is not possible to tell which one. Right-click to say which one is yours.",
+  "hu": "A %1 MHz több szabványos csatorna között van (%2): csak a frekvenciából nem dönthető el, melyik. Jobb klikkel add meg, melyik a tiéd."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Channel %1, as you chose (it could also be %2). Right-click to change it.",
+  "hu": "%1 csatorna, ahogy választottad (lehet %2 is). Jobb klikkel módosíthatod."
+ },
+ {
+  "context": "MainWindow",
+  "source": "HDZero on %1: click to watch it. It needs 40 MS/s on a USB 3 port.",
+  "hu": "HDZero itt: %1: kattints a nézéséhez. USB 3 porton 40 MS/s kell hozzá."
+ },
+ {
+  "context": "MainWindow",
+  "source": "Which channel is it? (%1 MHz)",
+  "hu": "Melyik csatorna ez? (%1 MHz)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "%1 will be shown as %2 from now on",
+  "hu": "%1 mostantól %2 néven jelenik meg"
+ },
+ {
+  "context": "MainWindow",
+  "source": "Scanning %1/%2",
+  "hu": "Pásztázás %1/%2"
+ },
+ {
+  "context": "MainWindow",
+  "source": "%1 (digital, no picture)",
+  "hu": "%1 (digitális, nincs kép)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "%1 B/W",
+  "hu": "%1 FF"
+ },
+ {
+  "context": "MainWindow",
+  "source": "no sync",
+  "hu": "nincs szinkron"
+ },
+ {
+  "context": "MainWindow",
+  "source": "HDZero: no picture yet",
+  "hu": "HDZero: még nincs kép"
+ },
+ {
+  "context": "MainWindow",
+  "source": "idle",
+  "hu": "tétlen"
+ },
+ {
+  "context": "MainWindow",
+  "source": "scan",
+  "hu": "pásztázás"
+ },
+ {
+  "context": "MainWindow",
+  "source": "watch",
+  "hu": "figyelés"
+ },
+ {
+  "context": "MainWindow",
+  "source": "test",
+  "hu": "teszt"
+ },
+ {
+  "context": "MainWindow",
+  "source": "mode: %1  rx: %2",
+  "hu": "mód: %1  rx: %2"
+ },
+ {
+  "context": "MainWindow",
+  "source": "%1 MS/s%2  lock %3%  %4 fps",
+  "hu": "%1 MS/s%2  zár %3%  %4 fps"
+ },
+ {
+  "context": "MainWindow",
+  "source": " (fallback)",
+  "hu": " (tartalék)"
+ },
+ {
+  "context": "MainWindow",
+  "source": "dropped: %1  restarts: %2",
+  "hu": "eldobva: %1  újraindítás: %2"
+ },
+ {
+  "context": "MainWindow",
+  "source": "HDZero: EVM %1 dB  late banks: %2  missing packets: %3",
+  "hu": "HDZero: EVM %1 dB  késő bankok: %2  hiányzó csomagok: %3"
+ },
+ {
+  "context": "MainWindow",
+  "source": "dropped: %1",
+  "hu": "eldobva: %1"
+ },
+ {
+  "context": "MainWindow",
+  "source": "error: %1",
+  "hu": "hiba: %1"
+ },
+ {
+  "context": "MainWindow",
+  "source": "WARNING: USB 2, no 40 MS/s. Use a USB 3 port.",
+  "hu": "FIGYELEM: USB 2, nincs 40 MS/s. Használj USB 3 portot."
+ },
+ {
+  "context": "NavBar",
+  "source": "Receive",
+  "hu": "Vétel"
+ },
+ {
+  "context": "NavBar",
+  "source": "Analyze",
+  "hu": "Elemzés"
+ },
+ {
+  "context": "NavBar",
+  "source": "Video",
+  "hu": "Videó"
+ },
+ {
+  "context": "NavBar",
+  "source": "5.8 GHz channels",
+  "hu": "5,8 GHz-es csatornák"
+ },
+ {
+  "context": "NavBar",
+  "source": "ELRS 2.4 GHz",
+  "hu": "ELRS 2,4 GHz"
+ },
+ {
+  "context": "NavBar",
+  "source": "Expand the sidebar",
+  "hu": "Oldalsáv kinyitása"
+ },
+ {
+  "context": "NavBar",
+  "source": "Collapse the sidebar",
+  "hu": "Oldalsáv becsukása"
+ },
+ {
+  "context": "NavBar",
+  "source": "%1 (measuring)",
+  "hu": "%1 (mér)"
+ },
+ {
+  "context": "NavBar",
+  "source": "Connected",
+  "hu": "Csatlakoztatva"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Channel",
+  "hu": "Csatorna"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Race",
+  "hu": "Verseny"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Time",
+  "hu": "Idő"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Event",
+  "hu": "Esemény"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Details",
+  "hu": "Részletek"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Time since race tracking started (sweep number in the tooltip).",
+  "hu": "A versenykövetés indulása óta eltelt idő (a pásztázás száma a súgóbuborékban)."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Warnings, recommendations and changes of every race since the program started, and a summary of each channel when it stops.",
+  "hu": "A program indulása óta minden verseny figyelmeztetései, javaslatai és változásai, valamint leálláskor csatornánként egy összegzés."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "By pilot",
+  "hu": "Pilótánként"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Timeline",
+  "hu": "Idővonal"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "By pilot: who had the most trouble and which, grouped as serious, warnings, channel changes and information. Timeline: every event in order.",
+  "hu": "Pilótánként: kinek volt a legtöbb gondja és milyen, csoportosítva: súlyos, figyelmeztetés, csatornaváltás és információ. Idővonal: minden esemény sorrendben."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Pilot",
+  "hu": "Pilóta"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Video",
+  "hu": "Videó"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Serious",
+  "hu": "Súlyos"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Warnings",
+  "hu": "Figyelmeztetések"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Changes",
+  "hu": "Változások"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Info",
+  "hu": "Infó"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "One pilot per pinned channel when the race started, with the channels it went through.",
+  "hu": "A verseny indulásakor rögzített csatornánként egy pilóta, az általa bejárt csatornákkal."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Estimated video quality (dB, more is better) and its SNR in the worst moments. After a move, only on its new channel.",
+  "hu": "Becsült videóminőség (dB, a több a jobb) és az SNR a legrosszabb pillanatokban. Áthelyezés után csak az új csatornáján."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Its channel gave it trouble: someone else on top of it or interference (move recommended, or no better free channel).",
+  "hu": "A csatornája gondot okozott: valaki más volt rajta, vagy interferencia (áthelyezés javasolt, vagy nincs jobb szabad csatorna)."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Weak video that is not the channel's fault (antennas, power, distance), or a signal that would not go away.",
+  "hu": "Gyenge videó, ami nem a csatorna hibája (antennák, teljesítmény, távolság), vagy egy jel, ami nem tűnt el."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Channel changes applied.",
+  "hu": "Alkalmazott csatornaváltások."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Copy as text",
+  "hu": "Másolás szövegként"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "The race chosen above (or all), one line per event, to paste in a message or an e-mail.",
+  "hu": "A fent választott verseny (vagy mind), eseményenként egy sor, üzenetbe vagy e-mailbe illesztéshez."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Export...",
+  "hu": "Exportálás..."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "The events as a table (CSV) or text, to open in a spreadsheet; the pictures go in a folder next to it.",
+  "hu": "Az események táblázatként (CSV) vagy szövegként, táblázatkezelőben való megnyitáshoz; a képek egy mellette lévő mappába kerülnek."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "A page to open in the browser, send or print: each pilot with its weak video pictures and times, and the timeline. Of the race chosen above.",
+  "hu": "Böngészőben megnyitható, elküldhető vagy nyomtatható oldal: minden pilóta a gyenge videós képeivel és időpontjaival, és az idővonal. A fent választott versenyből."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Automatic saving: the report and/or the data of each race, when it ends.",
+  "hu": "Automatikus mentés: minden verseny jelentése és/vagy adatai, amikor véget ér."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Clear history",
+  "hu": "Előzmények törlése"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Removes the events and pictures of the races already finished, and the events so far of the one running (it carries on).",
+  "hu": "Törli a már befejezett versenyek eseményeit és képeit, valamint a futó verseny eddigi eseményeit (az folytatódik)."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Not seen for %1",
+  "hu": "Nem látszott %1 ideig"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "From %1 (+%2, its last SNR measured) until it was seen again.",
+  "hu": "%1 óta (+%2, az utolsó mért SNR-je), amíg újra meg nem jelent."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Weak video: picture",
+  "hu": "Gyenge videó: kép"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Back to the tab",
+  "hu": "Vissza a fülre"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Open in window",
+  "hu": "Megnyitás ablakban"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "The history in a window of its own: more room for the pictures.",
+  "hu": "Az előzmények külön ablakban: több hely a képeknek."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Save race report",
+  "hu": "Versenyjelentés mentése"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Web page (*.html)",
+  "hu": "Weboldal (*.html)"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Report saved to %1.",
+  "hu": "Jelentés mentve ide: %1."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Double-click to see the picture. It is what the adapter received in the pits, not what the pilot saw in the goggles.",
+  "hu": "Dupla kattintás a kép megtekintéséhez. Ezt kapta az adapter a boxban, nem ezt látta a pilóta a szemüvegben."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "What the adapter received in the pits, not what the pilot saw in the goggles.",
+  "hu": "Ezt kapta az adapter a boxban, nem ezt látta a pilóta a szemüvegben."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "no data",
+  "hu": "nincs adat"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "No data yet: no sweep in this race.",
+  "hu": "Még nincs adat: ebben a versenyben nem volt pásztázás."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "No data yet: no sweep.",
+  "hu": "Még nincs adat: nem volt pásztázás."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "%1 of %2 sweeps without it (%3 %)",
+  "hu": "%2 pásztázásból %1 nélküle (%3 %)"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "SNR %1 / %2 dB, quality %3 dB, %4, intruders %5 %, interference %6 dB (%7 sweeps).",
+  "hu": "SNR %1 / %2 dB, minőség %3 dB, %4, behatolók %5 %, interferencia %6 dB (%7 pásztázás)."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "SNR %1 / %2 dB, quality %3 dB, %4, intruders %5 %, interference %6 dB.",
+  "hu": "SNR %1 / %2 dB, minőség %3 dB, %4, behatolók %5 %, interferencia %6 dB."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "From",
+  "hu": "Kezdete"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Duration (s)",
+  "hu": "Időtartam (s)"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "worst moment %1: %2",
+  "hu": "legrosszabb pillanat %1: %2"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "until %1, when it was seen again",
+  "hu": "%1-ig, amikor újra megjelent"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Could not save all of %1 (or its pictures).",
+  "hu": "Nem sikerült mindent menteni: %1 (vagy a képei)."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Channel changes",
+  "hu": "Csatornaváltások"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Information",
+  "hu": "Információ"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Race %1",
+  "hu": "%1. verseny"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Whole race",
+  "hu": "Teljes verseny"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Pilot %1",
+  "hu": "%1. pilóta"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Sweep %1",
+  "hu": "%1. pásztázás"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "The most trouble",
+  "hu": "A legtöbb gond"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Most trouble: <b>%1</b>: its pilot was never seen.",
+  "hu": "A legtöbb gond: <b>%1</b>: a pilótája egyszer sem látszott."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Most trouble: <b>%1</b>: %2 serious, %3 warning(s).",
+  "hu": "A legtöbb gond: <b>%1</b>: %2 súlyos, %3 figyelmeztetés."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "No trouble: %1.",
+  "hu": "Nem volt gond: %1."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "No pilot had any trouble.",
+  "hu": "Egyik pilótának sem volt gondja."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Which race to show, copy and report: all, or one of them.",
+  "hu": "Melyik versenyt mutassa, másolja és jelentse: mindet, vagy egyet."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Report...",
+  "hu": "Jelentés..."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "When each race ends, save automatically:",
+  "hu": "Minden verseny végén automatikus mentés:"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Its report",
+  "hu": "A jelentése"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Its data (CSV and pictures)",
+  "hu": "Az adatai (CSV és képek)"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Folder: %1 (change...)",
+  "hu": "Mappa: %1 (módosítás...)"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Open the folder",
+  "hu": "Mappa megnyitása"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Folder for the race reports",
+  "hu": "Mappa a versenyjelentéseknek"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Could not create the folder %1.",
+  "hu": "Nem sikerült létrehozni a mappát: %1."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Race %1 saved automatically in %2: %3.",
+  "hu": "A(z) %1. verseny automatikusan mentve ide: %2: %3."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "All races",
+  "hu": "Minden verseny"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Race %1 · %2–%3 · %n pilot(s)",
+  "hu": "%1. verseny · %2–%3 · %n pilóta"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Race %1 · %2, in progress · %n pilot(s)",
+  "hu": "%1. verseny · %2, folyamatban · %n pilóta"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Its pilot was never seen.",
+  "hu": "A pilótája egyszer sem látszott."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Clear the race history?",
+  "hu": "Törlöd a versenyek előzményeit?"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "The events and pictures of the finished races go, and the events so far of the one running. It cannot be undone: export it or generate the report first to keep it.",
+  "hu": "A befejezett versenyek eseményei és képei, valamint a futó verseny eddigi eseményei törlődnek. Nem vonható vissza: a megőrzéshez előbb exportáld, vagy készíts jelentést."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Date",
+  "hu": "Dátum"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Sweep",
+  "hu": "Pásztázás"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Race no.",
+  "hu": "Verseny sz."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Category",
+  "hu": "Kategória"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Export race history",
+  "hu": "Versenyelőzmények exportálása"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "CSV (*.csv);;Text (*.txt)",
+  "hu": "CSV (*.csv);;Szöveg (*.txt)"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Could not save %1.",
+  "hu": "Nem sikerült menteni: %1."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Exported to %1.",
+  "hu": "Exportálva ide: %1."
+ },
+ {
+  "context": "RaceHistory",
+  "source": "not seen",
+  "hu": "nem látszik"
+ },
+ {
+  "context": "RaceHistory",
+  "source": "Its pilot has not been seen.",
+  "hu": "A pilótája nem látszott."
+ },
+ {
+  "context": "RaceReport",
+  "source": "%1 h %2 min",
+  "hu": "%1 ó %2 perc"
+ },
+ {
+  "context": "RaceReport",
+  "source": "%1 min %2 s",
+  "hu": "%1 perc %2 s"
+ },
+ {
+  "context": "RaceReport",
+  "source": "%1 s",
+  "hu": "%1 s"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Pilot %1",
+  "hu": "%1. pilóta"
+ },
+ {
+  "context": "RaceReport",
+  "source": "until %1, when it was seen again",
+  "hu": "%1-ig, amikor újra megjelent"
+ },
+ {
+  "context": "RaceReport",
+  "source": "until the end · worst moment %1: %2",
+  "hu": "a végéig · legrosszabb pillanat %1: %2"
+ },
+ {
+  "context": "RaceReport",
+  "source": "until %1 (%2) · worst moment %3: %4",
+  "hu": "%1-ig (%2) · legrosszabb pillanat %3: %4"
+ },
+ {
+  "context": "RaceReport",
+  "source": "+%1 to +%2 from the start",
+  "hu": "+%1-tól +%2-ig a rajttól"
+ },
+ {
+  "context": "RaceReport",
+  "source": "%1 – until the end",
+  "hu": "%1 – a végéig"
+ },
+ {
+  "context": "RaceReport",
+  "source": "from +%1",
+  "hu": "+%1-tól"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Worst moment: %1 (+%2, sweep %3), on %4: %5.",
+  "hu": "Legrosszabb pillanat: %1 (+%2, %3. pásztázás), itt: %4: %5."
+ },
+ {
+  "context": "RaceReport",
+  "source": "Weak video",
+  "hu": "Gyenge videó"
+ },
+ {
+  "context": "RaceReport",
+  "source": "What the adapter received in the pits, not what the pilot saw in the goggles.",
+  "hu": "Ezt kapta az adapter a boxban, nem ezt látta a pilóta a szemüvegben."
+ },
+ {
+  "context": "RaceReport",
+  "source": "Click to enlarge",
+  "hu": "Kattints a nagyításhoz"
+ },
+ {
+  "context": "RaceReport",
+  "source": "SNR at each sweep",
+  "hu": "SNR pásztázásonként"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Pilot not seen: %n time(s), %1 in total",
+  "hu": "A pilóta nem látszott: %n alkalommal, összesen %1"
+ },
+ {
+  "context": "RaceReport",
+  "source": "From its last SNR measured before (pilots are measured every ~14 s) to the sweep that sees it again. Under 30 s without it is not counted.",
+  "hu": "A korábbi utolsó mért SNR-jétől (a pilótákat kb. 14 s-onként méri) addig a pásztázásig, amely újra látja. A 30 s-nál rövidebb kiesés nem számít."
+ },
+ {
+  "context": "RaceReport",
+  "source": "SNR %1 / %2 dB · quality %3 dB · %4 of %5 sweeps without it (%6 %) · intruders %7 % · interference %8 dB",
+  "hu": "SNR %1 / %2 dB · minőség %3 dB · %5 pásztázásból %4 nélküle (%6 %) · behatolók %7 % · interferencia %8 dB"
+ },
+ {
+  "context": "RaceReport",
+  "source": "no data",
+  "hu": "nincs adat"
+ },
+ {
+  "context": "RaceReport",
+  "source": "never seen",
+  "hu": "egyszer sem látszott"
+ },
+ {
+  "context": "RaceReport",
+  "source": "%n serious",
+  "hu": "%n súlyos"
+ },
+ {
+  "context": "RaceReport",
+  "source": "%n weak video(s)",
+  "hu": "%n gyenge videó"
+ },
+ {
+  "context": "RaceReport",
+  "source": "%n dropout(s)",
+  "hu": "%n kiesés"
+ },
+ {
+  "context": "RaceReport",
+  "source": "%n warning(s)",
+  "hu": "%n figyelmeztetés"
+ },
+ {
+  "context": "RaceReport",
+  "source": "%n change(s)",
+  "hu": "%n változás"
+ },
+ {
+  "context": "RaceReport",
+  "source": "no trouble",
+  "hu": "nem volt gond"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Last seen %1 (+%2).",
+  "hu": "Utoljára látva: %1 (+%2)."
+ },
+ {
+  "context": "RaceReport",
+  "source": "Events (%1)",
+  "hu": "Események (%1)"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Worst video",
+  "hu": "Legrosszabb videó"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Weak video episodes",
+  "hu": "Gyenge videós szakaszok"
+ },
+ {
+  "context": "RaceReport",
+  "source": "No trouble",
+  "hu": "Nem volt gond"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Summary by channel",
+  "hu": "Összegzés csatornánként"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Race %1",
+  "hu": "%1. verseny"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Trouble",
+  "hu": "Gond"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Median quality",
+  "hu": "Medián minőség"
+ },
+ {
+  "context": "RaceReport",
+  "source": "%1 of %2",
+  "hu": "%1 / %2"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Race %1 · %2",
+  "hu": "%1. verseny · %2"
+ },
+ {
+  "context": "RaceReport",
+  "source": "%1 – %2 (%3) · %n pilot(s) on %4 · %5 sweeps",
+  "hu": "%1 – %2 (%3) · %n pilóta itt: %4 · %5 pásztázás"
+ },
+ {
+  "context": "RaceReport",
+  "source": "For the next race: move to %1.",
+  "hu": "A következő versenyre: áthelyezés ide: %1."
+ },
+ {
+  "context": "RaceReport",
+  "source": "Applied.",
+  "hu": "Alkalmazva."
+ },
+ {
+  "context": "RaceReport",
+  "source": "Pilot %1 (%2) · %3 dB",
+  "hu": "%1. pilóta (%2) · %3 dB"
+ },
+ {
+  "context": "RaceReport",
+  "source": "For the next race",
+  "hu": "A következő versenyre"
+ },
+ {
+  "context": "RaceReport",
+  "source": " · no pilot seen after %1 (+%2)",
+  "hu": " · %1 (+%2) után egy pilóta sem látszott"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Charts: SNR at each sweep (dB) against the time from the start. The video is weak below the dashed line (%1 dB); red band: weak video; grey band: its pilot not seen; orange dots: someone else on its channel.",
+  "hu": "Grafikonok: SNR pásztázásonként (dB) a rajttól eltelt idő függvényében. A szaggatott vonal (%1 dB) alatt gyenge a videó; piros sáv: gyenge videó; szürke sáv: a pilóta nem látszik; narancs pontok: valaki más a csatornáján."
+ },
+ {
+  "context": "RaceReport",
+  "source": "Timeline (%n event(s))",
+  "hu": "Idővonal (%n esemény)"
+ },
+ {
+  "context": "RaceReport",
+  "source": "Race report",
+  "hu": "Versenyjelentés"
+ },
+ {
+  "context": "RadioBackend",
+  "source": "Windows: the adapter has just switched to USB 3 and Windows gave it its Realtek driver again. Install the WinUSB driver once with File > Install adapter driver: it stays across replugs and USB 2/3 switches. Then unplug and replug the adapter and press Connect adapter.",
+  "hu": "Windows: az adapter épp USB 3-ra váltott, és a Windows újra a Realtek illesztőprogramot adta neki. Telepítsd egyszer a WinUSB illesztőprogramot a Fájl > Adapter illesztőprogram telepítése menüponttal: megmarad újracsatlakoztatás és USB 2/3 váltás után is. Utána húzd ki és dugd vissza az adaptert, és nyomd meg az Adapter csatlakoztatása gombot."
+ },
+ {
+  "context": "RadioBackend",
+  "source": "Windows: the adapter needs the WinUSB driver. Install it once with File > Install adapter driver (administrator permission), then unplug and replug the adapter. Plug it into a USB 3 (blue) port.",
+  "hu": "Windows: az adapterhez WinUSB illesztőprogram kell. Telepítsd egyszer a Fájl > Adapter illesztőprogram telepítése menüponttal (rendszergazdai engedély), majd húzd ki és dugd vissza az adaptert. USB 3 (kék) portba dugd."
+ },
+ {
+  "context": "RadioBackend",
+  "source": "Linux: the rtw88_8822bu driver must not hold the adapter and your user needs permission: sudo cp packaging/linux/60-kepyur.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger, then replug it. Use a USB 3 port.",
+  "hu": "Linux: az rtw88_8822bu illesztőprogram nem foghatja az adaptert, és a felhasználódnak jogosultság kell: sudo cp packaging/linux/60-kepyur.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger, majd dugd be újra. USB 3 portot használj."
+ },
+ {
+  "context": "RadioBackend",
+  "source": "Looking for the adapter...",
+  "hu": "Adapter keresése..."
+ },
+ {
+  "context": "RadioBackend",
+  "source": "Switching the adapter to USB 3...",
+  "hu": "Az adapter USB 3-ra váltása..."
+ },
+ {
+  "context": "RadioBackend",
+  "source": "Starting the chip (~5 s)...",
+  "hu": "A chip indítása (~5 s)..."
+ },
+ {
+  "context": "RadioBackend",
+  "source": "The adapter was disconnected. Plug it back in: it will reconnect by itself.",
+  "hu": "Az adapter le lett választva. Dugd vissza: magától újracsatlakozik."
+ },
+ {
+  "context": "RadioBackend",
+  "source": "Could not reopen the adapter; retrying.",
+  "hu": "Nem sikerült újra megnyitni az adaptert; újrapróbálkozás."
+ },
+ {
+  "context": "RadioBackend",
+  "source": "Adapter reconnected",
+  "hu": "Adapter újracsatlakoztatva"
+ },
+ {
+  "context": "RadioBackend",
+  "source": "Receiver stuck: reopening the adapter...",
+  "hu": "A vevő elakadt: az adapter újranyitása..."
+ },
+ {
+  "context": "RadioBackend",
+  "source": "Adapter recovered",
+  "hu": "Az adapter helyreállt"
+ },
+ {
+  "context": "ReceiverPicker",
+  "source": "Receiver",
+  "hu": "Vevő"
+ },
+ {
+  "context": "ReceiverPicker",
+  "source": "Auto",
+  "hu": "Auto"
+ },
+ {
+  "context": "ReceiverPicker",
+  "source": "Which radio shows the video. Auto: the RTL8812BU adapter (colour, full resolution), otherwise the ESP32-C5 (black and white, 48 pixels per line).",
+  "hu": "Melyik rádió mutatja a videót. Auto: az RTL8812BU adapter (színes, teljes felbontás), különben az ESP32-C5 (fekete-fehér, soronként 48 pixel)."
+ },
+ {
+  "context": "ReceiverPicker",
+  "source": "Which radio measures. Auto: the RTL8812BU adapter if it is free (it listens longer and recognises digital video), otherwise the ESP32-C5. An analysis keeps its radio until it stops.",
+  "hu": "Melyik rádió mér. Auto: az RTL8812BU adapter, ha szabad (tovább hallgat és felismeri a digitális videót), különben az ESP32-C5. Egy elemzés a rádióját a leállásáig megtartja."
+ },
+ {
+  "context": "ReceiverPicker",
+  "source": "The ESP32-C5 cannot do this analyzer yet: it reads the 2.4 GHz band differently from the adapter.",
+  "hu": "Az ESP32-C5 ezt az elemzőt még nem tudja: a 2,4 GHz-es sávot másképp olvassa, mint az adapter."
+ },
+ {
+  "context": "ReceiverPicker",
+  "source": "Measuring with the %1",
+  "hu": "Mérés ezzel: %1"
+ },
+ {
+  "context": "ScanChannelsDialog",
+  "source": "L  Low band",
+  "hu": "L  Alsó sáv"
+ },
+ {
+  "context": "ScanChannelsDialog",
+  "source": "Channels to scan",
+  "hu": "Pásztázandó csatornák"
+ },
+ {
+  "context": "ScanChannelsDialog",
+  "source": "Scan only the channels your VTX may be on: every 20 MHz step skipped saves about a second. With every channel selected the full range is swept, including non-standard frequencies.",
+  "hu": "Csak azokat a csatornákat pásztázd, amelyeken a VTX-ed lehet: minden kihagyott 20 MHz-es lépés kb. egy másodpercet spórol. Minden csatornát kiválasztva a teljes tartományt pásztázza, a nem szabványos frekvenciákkal együtt."
+ },
+ {
+  "context": "ScanChannelsDialog",
+  "source": "All",
+  "hu": "Mind"
+ },
+ {
+  "context": "ScanChannelsDialog",
+  "source": "None",
+  "hu": "Egyik sem"
+ },
+ {
+  "context": "ScanChannelsDialog",
+  "source": "All %1 channels: full sweep, %2 steps.",
+  "hu": "Mind a %1 csatorna: teljes pásztázás, %2 lépés."
+ },
+ {
+  "context": "ScanChannelsDialog",
+  "source": "%1 of %2 channels: %3 of %4 steps.",
+  "hu": "%2 csatornából %1: %4 lépésből %3."
+ },
+ {
+  "context": "SpectrumView",
+  "source": "Analog",
+  "hu": "Analóg"
+ },
+ {
+  "context": "SpectrumView",
+  "source": "Sweep",
+  "hu": "Pásztázás"
+ },
+ {
+  "context": "SpectrumView",
+  "source": "analog",
+  "hu": "analóg"
+ },
+ {
+  "context": "SpectrumView",
+  "source": "Unpin %1 (%2, %3 MHz)",
+  "hu": "%1 rögzítésének feloldása (%2, %3 MHz)"
+ },
+ {
+  "context": "SpectrumView",
+  "source": "Pin %1 (%2, %3 MHz)",
+  "hu": "%1 rögzítése (%2, %3 MHz)"
+ },
+ {
+  "context": "SpectrumView",
+  "source": "Right-click a channel mark to pin it",
+  "hu": "Jobb klikk egy csatornajelölésen a rögzítéshez"
+ },
+ {
+  "context": "SpectrumView",
+  "source": "Unpin all",
+  "hu": "Összes rögzítés feloldása"
+ },
+ {
+  "context": "StubBackend",
+  "source": "Demo mode (no adapter)",
+  "hu": "Demó mód (nincs adapter)"
+ },
+ {
+  "context": "StubBackend",
+  "source": "Scanning (simulated)...",
+  "hu": "Pásztázás (szimulált)..."
+ },
+ {
+  "context": "VideoWidget",
+  "source": "NO SIGNAL",
+  "hu": "NINCS JEL"
+ },
+ {
+  "context": "VideoWidget",
+  "source": "Last picture %1 s ago",
+  "hu": "Utolsó kép %1 s-mal ezelőtt"
+ },
+ {
+  "context": "WaterfallView",
+  "source": "%1 min",
+  "hu": "%1 perc"
+ },
+ {
+  "context": "WaterfallView",
+  "source": "%1 s ago",
+  "hu": "%1 s-mal ezelőtt"
+ },
+ {
+  "context": "WaterfallView",
+  "source": "peak %1 dB · %2 s ago",
+  "hu": "csúcs %1 dB · %2 s-mal ezelőtt"
+ },
+ {
+  "context": "WifiScanner",
+  "source": "hidden network",
+  "hu": "rejtett hálózat"
+ },
+ {
+  "context": "main",
+  "source": "%1: analog 5.8 GHz FPV receiver with an RTL8812BU adapter. Without options it connects the adapter on startup (configurable in Options).",
+  "hu": "%1: analóg 5,8 GHz-es FPV vevő RTL8812BU adapterrel. Kapcsolók nélkül induláskor csatlakoztatja az adaptert (a Beállításokban módosítható)."
+ },
+ {
+  "context": "main",
+  "source": "No hardware: simulated video and pilots",
+  "hu": "Nincs hardver: szimulált videó és pilóták"
+ },
+ {
+  "context": "main",
+  "source": "Connect and scan on startup (even if disabled in Options)",
+  "hu": "Csatlakozás és pásztázás induláskor (akkor is, ha a Beállításokban ki van kapcsolva)"
+ },
+ {
+  "context": "main",
+  "source": "Don't connect the adapter on startup",
+  "hu": "Ne csatlakoztassa az adaptert induláskor"
+ },
+ {
+  "context": "main",
+  "source": "Debug log",
+  "hu": "Hibakeresési napló"
+ },
+ {
+  "context": "main",
+  "source": "Connect and watch this frequency on startup",
+  "hu": "Csatlakozás és ennek a frekvenciának a figyelése induláskor"
+ },
+ {
+  "context": "main",
+  "source": "Sample rate when watching: 40 or 20 (MS/s)",
+  "hu": "Mintavételi sebesség figyeléskor: 40 vagy 20 (MS/s)"
+ },
+ {
+  "context": "main",
+  "source": "Start in full screen",
+  "hu": "Indítás teljes képernyőn"
+ },
+ {
+  "context": "main",
+  "source": "Interface language: en, es or system (saved)",
+  "hu": "A felület nyelve: en, es, hu vagy system (mentve)"
+ }
+]

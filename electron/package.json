@@ -1,0 +1,33 @@
+{
+  "name": "fpv-pitscope-mac",
+  "productName": "FPV-PitScope",
+  "version": "0.18.0",
+  "description": "FPV-PitScope web version (ESP32-C5, Web Serial) as a macOS app",
+  "main": "main.js",
+  "license": "GPL-2.0",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --mac --arm64"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "local.fpv-pitscope.mac",
+    "productName": "FPV-PitScope",
+    "directories": { "output": "../dist" },
+    "files": ["main.js", "package.json"],
+    "extraResources": [{ "from": "../FPV-PitScope/dist/web", "to": "web" }],
+    "mac": {
+      "target": ["dir", "dmg"],
+      "category": "public.app-category.utilities",
+      "icon": "../FPV-PitScope/assets/icons/app-512.png",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "extendInfo": { "NSHumanReadableCopyright": "GPL-2.0: FPV-PitScope by Pwn3dP4nd4, wrapped for macOS" }
+    },
+    "dmg": { "artifactName": "FPV-PitScope-${version}-arm64.dmg" }
+  }
+}

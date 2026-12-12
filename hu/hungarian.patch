@@ -1,0 +1,65 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index ca530aa..b92e42f 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -287,7 +287,7 @@ endif()
+ 
+ # ---- Idiomas: textos fuente en ingles; espanol en translations/*.ts, compilado (.qm) dentro del ejecutable ----
+ # Tras cambiar textos: cmake --build build/release (Windows: build/msys2) --target update_translations (actualiza los .ts con lupdate)
+-set(KP_TS_FILES translations/FPV-PitScope_es.ts)
++set(KP_TS_FILES translations/FPV-PitScope_es.ts translations/FPV-PitScope_hu.ts)
+ if(TARGET Qt6::lrelease)
+   qt_add_translations(FPV-PitScope TS_FILES ${KP_TS_FILES} RESOURCE_PREFIX "/i18n"
+                       LUPDATE_OPTIONS -no-obsolete -locations none)
+diff --git a/src/i18n.cpp b/src/i18n.cpp
+index 1cbe5e8..53a6c76 100644
+--- a/src/i18n.cpp
++++ b/src/i18n.cpp
+@@ -24,12 +24,16 @@ void drop(QTranslator *&t) {
+ 
+ QString setting() {
+     const QString s = appSettings().value("language").toString();
+-    return s == QLatin1String("en") || s == QLatin1String("es") ? s : QString();
++    return s == QLatin1String("en") || s == QLatin1String("es") || s == QLatin1String("hu") ? s : QString();
+ }
+ 
+ QString resolve(const QString &s) {
+     if (!s.isEmpty()) return s;
+-    return QLocale::system().language() == QLocale::Spanish ? QStringLiteral("es") : QStringLiteral("en");
++    switch (QLocale::system().language()) {
++    case QLocale::Spanish: return QStringLiteral("es");
++    case QLocale::Hungarian: return QStringLiteral("hu");
++    default: return QStringLiteral("en");
++    }
+ }
+ 
+ void apply(const QString &s) {
+diff --git a/src/main.cpp b/src/main.cpp
+index 79038a9..5e4e66f 100644
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -89,7 +89,7 @@ Options parseOptions(const QApplication &app) {
+     cli.process(app);
+     if (cli.isSet(langOpt)) {
+         const QString l = cli.value(langOpt).toLower();
+-        i18n::apply(l == QLatin1String("en") || l == QLatin1String("es") ? l : QString());
++        i18n::apply(l == QLatin1String("en") || l == QLatin1String("es") || l == QLatin1String("hu") ? l : QString());
+     }
+     Options o;
+     o.demo = cli.isSet(demo);
+diff --git a/src/main_window.cpp b/src/main_window.cpp
+index 65f0ad8..ddfdf73 100644
+--- a/src/main_window.cpp
++++ b/src/main_window.cpp
+@@ -895,8 +895,10 @@ void MainWindow::buildLanguageMenu() {
+     en->setData(QStringLiteral("en"));
+     QAction *es = langMenu_->addAction(QStringLiteral("Español"));
+     es->setData(QStringLiteral("es"));
++    QAction *hu = langMenu_->addAction(QStringLiteral("Magyar"));
++    hu->setData(QStringLiteral("hu"));
+     const QString cur = i18n::setting();
+-    for (QAction *a : {langSystemAct_, en, es}) {
++    for (QAction *a : {langSystemAct_, en, es, hu}) {
+         a->setCheckable(true);
+         langGroup_->addAction(a);
+         if (a->data().toString() == cur) a->setChecked(true);
