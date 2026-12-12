@@ -1,37 +1,41 @@
-# FPV-PitScope macOS-re
+# FPV-PitScope for macOS
 
-Az [FPV-PitScope](https://github.com/Pwn3dP4nd4/FPV-PitScope) (Pwn3dP4nd4) webes verziója macOS alkalmazásként, magyar fordítással.
-Nem hivatalos csomagolás: a program az eredeti szerzőé, itt csak a macOS-es burok, a build szkript és a magyar nyelv van.
+**English** · [Magyar](README.hu.md)
 
-Az FPV-PitScope webes verziója (Qt for WebAssembly, ESP32-C5 Web Serialon) Electron-ablakban.
-A pitscope-c5-firmware repó maga csak firmware: a webes app a hozzá tartozó FPV-PitScope repóban van,
-és benne van a firmware-telepítő is (View → C5 firmware installer, Cmd+2).
+The web version of [FPV-PitScope](https://github.com/Pwn3dP4nd4/FPV-PitScope) (by Pwn3dP4nd4) as a macOS app, with a
+Hungarian translation. Unofficial packaging: the program is the original author's; this repository only adds the macOS
+wrapper, the build script and the Hungarian language.
 
-## Fordítás forrásból
+The FPV-PitScope web version (Qt for WebAssembly, talking to an ESP32-C5 board over Web Serial) runs in an Electron
+window, because Safari's engine (WKWebView) has no Web Serial. The firmware installer for the board
+([pitscope-c5-firmware](https://github.com/Pwn3dP4nd4/pitscope-c5-firmware)) is included too: View → C5 firmware
+installer (Cmd+2).
+
+## Build from source
 
 ```bash
-git clone --recursive <ez a repó>
-cd <a mappa>
+git clone --recursive https://github.com/thenameless88/fpv-pitscope-macos-hu
+cd fpv-pitscope-macos-hu
 ./build-mac.sh
 ```
 
-Eredmény:
-- App: `dist/mac-arm64/FPV-PitScope.app` (húzd az Alkalmazások mappába)
-- DMG: `dist/FPV-PitScope-0.18.0-arm64.dmg`
-- Magyarul is: a Nyelv menüben (English / Español / Magyar), magyar rendszernyelvnél magától magyar.
-  A fordítás a `hu/` mappában van: `hu.json` (a szövegek), `make_ts.py` (ebből lesz a `.ts`),
-  `hungarian.patch` (a nyelv a kódban és a menüben). A build mindkettőt magától rárakja a forrásra.
-  Ha az upstream új szöveget hoz, a build figyelmeztet, és az a szöveg angolul marad, amíg a `hu.json`-ba be nem kerül.
-- Ad-hoc aláírású, Apple Silicon. Másik Macen az első indításnál: jobb klikk → Megnyitás.
+Result:
+- App: `dist/mac-arm64/FPV-PitScope.app` (drag it to Applications)
+- Disk image: `dist/FPV-PitScope-0.18.0-arm64.dmg`
+- Languages: English, Spanish and Hungarian, in the Language menu; with a Hungarian system language it starts in
+  Hungarian. The translation is in `hu/`: `hu.json` (the texts), `make_ts.py` (turns them into the `.ts` file) and
+  `hungarian.patch` (adds the language to the code and the menu). The build applies both to the source by itself.
+  If upstream adds new texts, the build warns and those texts stay in English until they are added to `hu.json`.
+- Ad-hoc signed, Apple Silicon. On another Mac, open it the first time with right-click → Open.
 
-## Újraépítés
+## Rebuild
 
 ```bash
-./build-mac.sh            # a meglévő forrásból
-./build-mac.sh --update   # előbb az FPV-PitScope legfrissebb forrása (utána commitold a submodule-t)
+./build-mac.sh            # from the current source
+./build-mac.sh --update   # the latest FPV-PitScope source first (then commit the submodule)
 ```
 
-Kell hozzá: `brew install cmake ninja node bash`, valamint a `toolchain/` mappa:
+Requirements: `brew install cmake ninja node bash`, and the `toolchain/` folder:
 
 ```bash
 T=$PWD/toolchain
@@ -42,12 +46,14 @@ git clone --depth 1 https://github.com/emscripten-core/emsdk.git $T/emsdk
 $T/emsdk/emsdk install 5.0.5 && $T/emsdk/emsdk activate 5.0.5
 ```
 
-## Mappák
+## Layout
 
-- `FPV-PitScope/`: a webes app forrása, git submodule (github.com/Pwn3dP4nd4/FPV-PitScope); a build rakja rá a `hu/hungarian.patch`-et
-- `electron/`: a burok (`main.js`: `pitscope://app` séma, soros port választó, linkek a böngészőben)
-- `toolchain/`: Qt, Emscripten, aqt (kb. 4 GB, törölhető, ha nem építesz újra)
+- `FPV-PitScope/`: the web app source, a git submodule (github.com/Pwn3dP4nd4/FPV-PitScope); the build applies
+  `hu/hungarian.patch` to it
+- `electron/`: the wrapper (`main.js`: the `pitscope://app` scheme, the serial port chooser, links open in the browser)
+- `toolchain/`: Qt, Emscripten, aqt (about 4 GB, not in the repository; delete it if you do not rebuild)
 
-## Licenc
+## License
 
-GPL-2.0, mint az FPV-PitScope-é (LICENSE). A firmware-telepítőben lévő pitscope-c5 firmware is GPL; a forrása: github.com/Pwn3dP4nd4/pitscope-c5-firmware.
+GPL-2.0, like FPV-PitScope (see LICENSE). The pitscope-c5 firmware in the firmware installer is GPL too; its source:
+github.com/Pwn3dP4nd4/pitscope-c5-firmware.
